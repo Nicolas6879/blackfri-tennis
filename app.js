@@ -87,7 +87,9 @@ const PRODUCTS = [
     "desc": "Rival directo del Merrell SpeedARC Matis: diseño tech-trail geométrico con membrana impermeable y tracción todoterreno de gama alta.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "10 / 10.5 / 11 US (revisar en Amazon CO)"
+    "verifiedSizes": "10 / 10.5 / 11 US (revisar en Amazon CO)",
+    "ankleRehab": true,
+    "rehabType": "stability"
   },
   {
     "id": "ver-amz-tr-b0clwdvmfc",
@@ -109,7 +111,9 @@ const PRODUCTS = [
     "desc": "Rival directo del Merrell SpeedARC Matis: diseño tech-trail geométrico con membrana impermeable y tracción todoterreno de gama alta.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "10 / 10.5 / 11 US (revisar en Amazon CO)"
+    "verifiedSizes": "10 / 10.5 / 11 US (revisar en Amazon CO)",
+    "ankleRehab": true,
+    "rehabType": "stability"
   },
   {
     "id": "ver-amz-tr-b0clw24gc8",
@@ -1595,7 +1599,9 @@ const PRODUCTS = [
     "desc": "🩺 Confort experto: Referente podológico en estabilidad y amortiguación (4D Guidance + PureGEL). Gran ganga al 60% OFF.",
     "source": "En Vivo · Stock 10.5/11",
     "image": "imagenes/ver-co-asics-1011b548-404.jpg",
-    "dealStatus": "active"
+    "dealStatus": "active",
+    "ankleRehab": true,
+    "rehabType": "stability"
   },
   {
     "id": "ver-co-asics-1011b548-005",
@@ -1623,7 +1629,9 @@ const PRODUCTS = [
     "desc": "🩺 Confort experto: Referente podológico en estabilidad y amortiguación (4D Guidance + PureGEL). Gran ganga al 60% OFF.",
     "source": "En Vivo · Stock 10.5/11",
     "image": "imagenes/ver-co-asics-1011b548-005.jpg",
-    "dealStatus": "active"
+    "dealStatus": "active",
+    "ankleRehab": true,
+    "rehabType": "stability"
   },
   {
     "id": "ver-co-asics-1201a764-009",
@@ -2848,7 +2856,9 @@ const PRODUCTS = [
     "desc": "🩺 Confort experto: Certificado APMA (Asociación Médica Podológica Americana): base ancha + GlideRoll Rocker para fascitis y estar de pie 12h.",
     "source": "Apify · Amazon CO",
     "image": "imagenes/ver-amz-b0d3fkm773.jpg",
-    "dealStatus": "active"
+    "dealStatus": "active",
+    "ankleRehab": true,
+    "rehabType": "stability"
   },
   {
     "id": "ver-amz-b0cprpxv9q",
@@ -3047,7 +3057,9 @@ const PRODUCTS = [
     "desc": "🩺 Confort experto: Certificado APMA (Asociación Médica Podológica Americana): base ancha + GlideRoll Rocker para fascitis y estar de pie 12h.",
     "source": "Apify · Amazon CO",
     "image": "imagenes/ver-amz-b0czf3tdb3.jpg",
-    "dealStatus": "active"
+    "dealStatus": "active",
+    "ankleRehab": true,
+    "rehabType": "stability"
   },
   {
     "id": "ver-ml-mco1764300735",
@@ -6405,7 +6417,9 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: Nike Structure: soporte de arco estable con amortiguación elástica Cushlon/Air Zoom para uso prolongado.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-cld-daf-ni010shy5lgvco.jpg",
-    "dealStatus": "active"
+    "dealStatus": "active",
+    "ankleRehab": true,
+    "rehabType": "stability"
   },
   {
     "id": "ver-cld-daf-ni010shy5lglco",
@@ -10605,6 +10619,246 @@ const PRODUCTS = [
     "verified": true,
     "dealStatus": "active",
     "verifiedSizes": "Tallas mujer hoy: 7.5 US"
+  },
+  {
+    "id": "ver-rehab-amz-b08rrkrpxv",
+    "brand": "Xero Shoes",
+    "name": "Xero Shoes Prio Barefoot (Reentrenamiento Propioceptivo)",
+    "category": "R",
+    "ankleRehab": true,
+    "rehabType": "retrain",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 64.28,
+    "regularPrice": 98.88,
+    "url": "https://www.amazon.com/dp/B08RRKRPXV",
+    "image": "imagenes/ver-rehab-amz-b08rrkrpxv.jpg",
+    "materials": "Drop 0 + Suela baja FeelTrue + Correas laterales huarache",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "Referencia #1 en fisioterapia para reentrenar tobillo: suela baja sin desnivel (elimina el efecto palanca de torceduras), puntera anatómica ancha y correas laterales que sujetan el talón.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "10 / 10.5 / 11 US (revisar en Amazon CO)"
+  },
+  {
+    "id": "ver-rehab-amz-b0f49kz6xq",
+    "brand": "Xero Shoes",
+    "name": "Xero Shoes Prio Neo Barefoot Training",
+    "category": "R",
+    "ankleRehab": true,
+    "rehabType": "retrain",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 69.72,
+    "regularPrice": 108.77,
+    "url": "https://www.amazon.com/dp/B0F49KZ6XQ",
+    "image": "imagenes/ver-rehab-amz-b0f49kz6xq.jpg",
+    "materials": "Drop 0 + Puntera ancha + Malla soldada deportiva",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "Versión más estilizada y moderna del Prio: cero desnivel talón-punta para activar los músculos peroneos e intrínsecos del pie con estética urbana limpia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "10 / 10.5 / 11 US (revisar en Amazon CO)"
+  },
+  {
+    "id": "ver-rehab-amz-b0fn6ws5nt",
+    "brand": "WHITIN",
+    "name": "WHITIN Wide Toe Box Barefoot W882",
+    "category": "R",
+    "ankleRehab": true,
+    "rehabType": "retrain",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 35.9,
+    "regularPrice": 53.97,
+    "url": "https://www.amazon.com/dp/B0FN6WS5NT",
+    "image": "imagenes/ver-rehab-amz-b0fn6ws5nt.jpg",
+    "materials": "Drop 0 + Puntera ancha anatómica + Plantilla removible",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "Opción más económica (~$129k COP) para empezar sesiones progresivas de 20-45 min/día reentrenando la propiocepción del pie. Plantilla removible para transición gradual.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "10 / 10.5 / 11 US (revisar en Amazon CO)"
+  },
+  {
+    "id": "ver-rehab-amz-b09mvw4kyz",
+    "brand": "WHITIN",
+    "name": "WHITIN Wide Barefoot Casual Sneaker W81",
+    "category": "R",
+    "ankleRehab": true,
+    "rehabType": "retrain",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 37.57,
+    "regularPrice": 53.98,
+    "url": "https://www.amazon.com/dp/B09MVW4KYZ",
+    "image": "imagenes/ver-rehab-amz-b09mvw4kyz.jpg",
+    "materials": "Drop 0 + Lona/Sintético casual + Suela plana flexible",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "Look casual minimalista (~$135k COP) con puntera ancha para que los dedos se abran al pisar y mejoren el equilibrio lateral en caminatas cortas diarias.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "10 / 10.5 / 11 US (revisar en Amazon CO)"
+  },
+  {
+    "id": "ver-rehab-amz-b0d481nz7f",
+    "brand": "Altra",
+    "name": "Altra Escalante 4 (Zero-Drop + Espuma EGO)",
+    "category": "R",
+    "ankleRehab": true,
+    "rehabType": "retrain",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 88.84,
+    "regularPrice": 128.5,
+    "url": "https://www.amazon.com/dp/B0D481NZ7F",
+    "image": "imagenes/ver-rehab-amz-b0d481nz7f.jpg",
+    "materials": "Zero-Drop (0 mm) + Puntera FootShape + 24 mm espuma Altra EGO",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "El puente científico ideal: combina Zero-Drop y puntera ancha para reentrenar el tobillo, pero con 24 mm de espuma estable para usar todo el día en asfalto sin maltratar la articulación.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "10 / 10.5 / 11 US (revisar en Amazon CO)"
+  },
+  {
+    "id": "ver-rehab-amz-b0gglnpgq3",
+    "brand": "Altra",
+    "name": "Altra Escalante 5 (Zero-Drop + FootShape)",
+    "category": "R",
+    "ankleRehab": true,
+    "rehabType": "retrain",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 96.85,
+    "regularPrice": 138.44,
+    "url": "https://www.amazon.com/dp/B0GGLNPGQ3",
+    "image": "imagenes/ver-rehab-amz-b0gglnpgq3.jpg",
+    "materials": "Zero-Drop (0 mm) + Puntera FootShape + Espuma Altra EGO",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "Última generación del Escalante: suela plana y estable con máxima libertad de dedos para fortalecer la musculatura intrínseca del pie con confort diario.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "10 / 10.5 / 11 US (revisar en Amazon CO)"
+  },
+  {
+    "id": "ver-rehab-amz-b0dm3gvl7p",
+    "brand": "Brooks",
+    "name": "Brooks Adrenaline GTS 25 (GuideRails Anti-Torcedura)",
+    "category": "R",
+    "ankleRehab": true,
+    "rehabType": "stability",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 102.96,
+    "regularPrice": 153.22,
+    "url": "https://www.amazon.com/dp/B0DM3GVL7P",
+    "image": "imagenes/ver-rehab-amz-b0dm3gvl7p.jpg",
+    "materials": "Rieles laterales GuideRails + Base ancha + DNA LOFT v3",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "El estándar de oro médico en protección lateral: sus rieles GuideRails a ambos lados del talón bloquean el exceso de movimiento del tobillo y protegen rodillas y ligamentos reconstruidos.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "10 / 10.5 / 11 US (revisar en Amazon CO)"
+  },
+  {
+    "id": "ver-rehab-amz-b0dplqlw3c",
+    "brand": "ASICS",
+    "name": "ASICS GT-1000 14 (Estabilidad 3D Guidance)",
+    "category": "R",
+    "ankleRehab": true,
+    "rehabType": "stability",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 98.84,
+    "regularPrice": 108.77,
+    "url": "https://www.amazon.com/dp/B0DPLQLW3C",
+    "image": "imagenes/ver-rehab-amz-b0dplqlw3c.jpg",
+    "materials": "Sistema 3D Guidance + Base ancha + Espuma FF BLAST firme",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "Zapatilla de estabilidad firme (sin efecto colchón tambaleante) con soporte de arco y talón seguro para caminatas largas en ciudad.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "10 / 10.5 / 11 US (revisar en Amazon CO)"
+  },
+  {
+    "id": "ver-rehab-daf-re059shyedh7co",
+    "brand": "Reebok",
+    "name": "Reebok Nanoflex TR 2 Blanco (Base Plana Estable)",
+    "category": "R",
+    "ankleRehab": true,
+    "rehabType": "stability",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 246900,
+    "regularPrice": 419900,
+    "url": "https://www.dafiti.com.co/Tenis-Hombre-Training-Reebok-Nanoflex-TR-2-Blanco-2688584.html",
+    "image": "imagenes/ver-rehab-daf-re059shyedh7co.jpg",
+    "materials": "Base plana de cross-training + Clip TPU en talón + Suela de alto agarre",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Calzado de cross-training con perfil bajo, base muy ancha y clip rígido de TPU en el talón: excelente control lateral para caminar y entrenar sin riesgo de volcar el tobillo.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO (10 US), 41.5 CO (10.5 US)"
+  },
+  {
+    "id": "ver-rehab-daf-re059shyajyico",
+    "brand": "Reebok",
+    "name": "Reebok Nanoflex TR Gris (Base Plana Estable)",
+    "category": "R",
+    "ankleRehab": true,
+    "rehabType": "stability",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 269900,
+    "regularPrice": 337441,
+    "url": "https://www.dafiti.com.co/Tenis-Hombre-Training-Reebok-Nanoflex-Tr-Gris-2866805.html",
+    "image": "imagenes/ver-rehab-daf-re059shyajyico.jpg",
+    "materials": "Base plana de cross-training + Clip TPU en talón + Suela de alto agarre",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Calzado de cross-training con perfil bajo, base muy ancha y clip rígido de TPU en el talón: excelente control lateral para caminar y entrenar sin riesgo de volcar el tobillo.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO (10 US), 41.5 CO (10.5 US)"
   }
 ];
 
@@ -10628,7 +10882,7 @@ let state = {
     'ASICS', 'Adidas', 'Adidas Originals', 'Adidas Performance', 'Reebok', 'Nike',
     'New Balance', 'Vans', 'Skechers', 'Under Armour', 'Nautica', 'Merrell',
     'HOKA', 'Columbia', 'Altra', 'Brooks', 'Mizuno', 'PUMA', 'Saucony', 'Salomon',
-    'FILA', 'Calvin Klein'
+    'FILA', 'Calvin Klein', 'Xero Shoes', 'WHITIN'
   ]),
   onlyWaterproof: false,
   onlyFreeShipping: false,
@@ -10657,6 +10911,14 @@ function isExpiredDeal(p) {
 
 function isWomenDeal(p) {
   return p.category === 'W' || p.gender === 'women';
+}
+
+function isRehabOnlyDeal(p) {
+  return p.category === 'R';
+}
+
+function isRehabEligible(p) {
+  return p.category === 'R' || p.ankleRehab === true;
 }
 
 function getPriceCop(product) {
@@ -10692,6 +10954,7 @@ function getCategoryMeta(cat) {
     case 'B': return { label: 'Fácil Limpieza' };
     case 'C': return { label: 'Máximo Confort' };
     case 'W': return { label: 'Mujer · Chunky' };
+    case 'R': return { label: 'Tobillo · Rehab' };
     default: return { label: 'Calzado' };
   }
 }
@@ -10818,7 +11081,8 @@ function getProductSearchIndex(p) {
     p.category === 'A' ? 'futurista escultorico diseno color' : '',
     p.category === 'B' ? 'facil limpieza cuero casual' : '',
     p.category === 'C' ? 'maximo confort nube podologo' : '',
-    p.category === 'W' ? 'mujer chunky plataforma balenciaga triple s beige blanco marfil' : ''
+    p.category === 'W' ? 'mujer chunky plataforma balenciaga triple s beige blanco marfil' : '',
+    p.ankleRehab || p.category === 'R' ? 'tobillo esguince rehab estabilidad propiocepcion barefoot zero drop puntera ancha' : ''
   ].join(' ');
   const normalized = normalizeSearchText(rawFields);
   const compact = normalized.replace(/\s+/g, '');
@@ -10901,12 +11165,14 @@ function renderBrandQuickDock() {
       if (!isExpiredDeal(p)) return false;
     } else if (state.category === 'W') {
       if (!isWomenDeal(p) || isExpiredDeal(p)) return false;
+    } else if (state.category === 'R') {
+      if (!isRehabEligible(p) || isExpiredDeal(p)) return false;
     } else {
-      if (isExpiredDeal(p) || isWomenDeal(p)) return false;
+      if (isExpiredDeal(p) || isWomenDeal(p) || isRehabOnlyDeal(p)) return false;
       if (state.onlyVerified && !p.verified) return false;
       if (state.category !== 'ALL' && p.category !== state.category) return false;
     }
-    if (!matchesVibe(p, state.vibe)) return false;
+    if (state.category !== 'W' && state.category !== 'R' && !matchesVibe(p, state.vibe)) return false;
     return true;
   });
 
@@ -10961,14 +11227,16 @@ function filterProducts(ignoreCatAndBrand = false) {
         if (!isExpiredDeal(p)) return false;
       } else if (state.category === 'W') {
         if (!isWomenDeal(p) || isExpiredDeal(p)) return false;
+      } else if (state.category === 'R') {
+        if (!isRehabEligible(p) || isExpiredDeal(p)) return false;
       } else {
-        if (isExpiredDeal(p) || isWomenDeal(p)) return false;
+        if (isExpiredDeal(p) || isWomenDeal(p) || isRehabOnlyDeal(p)) return false;
         if (state.onlyVerified && !p.verified) return false;
         if (!ignoreCatAndBrand && state.category !== 'ALL' && p.category !== state.category) return false;
       }
     }
 
-    if (!ignoreCatAndBrand && state.category !== 'W' && !matchesVibe(p, state.vibe)) return false;
+    if (!ignoreCatAndBrand && state.category !== 'W' && state.category !== 'R' && !matchesVibe(p, state.vibe)) return false;
     if (!ignoreCatAndBrand && state.quickBrand !== 'ALL' && p.brand !== state.quickBrand) return false;
 
     if (state.search.trim() !== '') {
@@ -10999,14 +11267,16 @@ function filterProducts(ignoreCatAndBrand = false) {
 }
 
 function updateCountsAndStats() {
-  const activeMen = PRODUCTS.filter(p => !state.discarded.has(p.id) && !isExpiredDeal(p) && !isWomenDeal(p) && (!state.onlyVerified || p.verified));
+  const activeMen = PRODUCTS.filter(p => !state.discarded.has(p.id) && !isExpiredDeal(p) && !isWomenDeal(p) && !isRehabOnlyDeal(p) && (!state.onlyVerified || p.verified));
   const activeWomen = PRODUCTS.filter(p => !state.discarded.has(p.id) && !isExpiredDeal(p) && isWomenDeal(p));
+  const activeRehab = PRODUCTS.filter(p => !state.discarded.has(p.id) && !isExpiredDeal(p) && isRehabEligible(p));
   const expiredCatalog = PRODUCTS.filter(p => !state.discarded.has(p.id) && isExpiredDeal(p));
 
   const countAll = document.getElementById('countAll');
   const countA = document.getElementById('countA');
   const countB = document.getElementById('countB');
   const countC = document.getElementById('countC');
+  const countR = document.getElementById('countR');
   const countW = document.getElementById('countW');
   const countExpired = document.getElementById('countExpired');
 
@@ -11014,6 +11284,7 @@ function updateCountsAndStats() {
   if (countA) countA.textContent = activeMen.filter(p => p.category === 'A').length;
   if (countB) countB.textContent = activeMen.filter(p => p.category === 'B').length;
   if (countC) countC.textContent = activeMen.filter(p => p.category === 'C').length;
+  if (countR) countR.textContent = activeRehab.length;
   if (countW) countW.textContent = activeWomen.length;
   if (countExpired) countExpired.textContent = expiredCatalog.length;
 
@@ -11021,7 +11292,9 @@ function updateCountsAndStats() {
   if (sizeMeta) {
     sizeMeta.textContent = state.category === 'W'
       ? 'MUJER · TALLAS 35–38 CO (5–7.5 US)'
-      : 'CO · TALLAS 41–44 (10–11 US)';
+      : (state.category === 'R'
+        ? 'REHAB TOBILLO · ZERO-DROP & ESTABILIDAD'
+        : 'CO · TALLAS 41–44 (10–11 US)');
   }
 
   const likedBadge = document.getElementById('likedCountBadge');
@@ -11036,7 +11309,7 @@ function updateCountsAndStats() {
   if (state.onlyFreeShipping) filterCount++;
   if (state.onlyBigDiscount) filterCount++;
   if (state.stores.size < 7) filterCount++;
-  if (state.brands.size < 22) filterCount++;
+  if (state.brands.size < 24) filterCount++;
 
   const badge = document.getElementById('activeFiltersBadge');
   if (badge) {
@@ -11058,16 +11331,22 @@ function renderProducts() {
   const countText = document.getElementById('resultsCountText');
   const expiredBanner = document.getElementById('expiredBanner');
   const womenBanner = document.getElementById('womenBanner');
+  const rehabBanner = document.getElementById('rehabBanner');
   let filtered = filterProducts(false);
   let broadenedFromCat = false;
 
   // Si hay texto en el buscador y en la pestaña/marca actual dio 0 resultados, amplía automáticamente a todo el catálogo activo (hombre) para no dejar al usuario en 0 pares
-  if (filtered.length === 0 && state.search.trim() !== '' && state.viewMode === 'catalog' && state.category !== 'W' && state.category !== 'EXPIRED') {
+  if (filtered.length === 0 && state.search.trim() !== '' && state.viewMode === 'catalog' && state.category !== 'W' && state.category !== 'R' && state.category !== 'EXPIRED') {
     const broad = filterProducts(true);
     if (broad.length > 0) {
       filtered = broad;
       broadenedFromCat = true;
     }
+  }
+
+  // En la pestaña Tobillo · Rehab ordenar por defecto por menor precio si está el orden default para ver primero los <$300k
+  if (state.category === 'R' && state.sortBy === 'discount-desc') {
+    filtered.sort((a, b) => getPriceCop(a) - getPriceCop(b));
   }
 
   state.currentFilteredIds = filtered.map(p => p.id);
@@ -11078,6 +11357,9 @@ function renderProducts() {
   if (womenBanner) {
     womenBanner.style.display = (state.viewMode === 'catalog' && state.category === 'W') ? 'block' : 'none';
   }
+  if (rehabBanner) {
+    rehabBanner.style.display = (state.viewMode === 'catalog' && state.category === 'R') ? 'block' : 'none';
+  }
 
   if (state.viewMode === 'liked') {
     countText.innerHTML = `${filtered.length} guardados · <button class="text-link-muted" id="btnBackCatalogInline">Ver activos</button>`;
@@ -11087,6 +11369,8 @@ function renderProducts() {
     countText.textContent = `${filtered.length} agotados / sin dto.`;
   } else if (state.category === 'W') {
     countText.textContent = `${filtered.length} pares mujer`;
+  } else if (state.category === 'R') {
+    countText.textContent = `${filtered.length} pares rehab tobillo`;
   } else if (broadenedFromCat) {
     countText.textContent = `${filtered.length} pares (en todo el catálogo)`;
   } else {

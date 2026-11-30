@@ -180,6 +180,53 @@ body {
   background: #4A3728;
 }
 
+.nav-tab-rehab {
+  color: #006340;
+  font-weight: 600;
+}
+
+.nav-tab-rehab.active {
+  color: #004D32;
+}
+
+.nav-tab-rehab.active::after {
+  background: #006340;
+}
+
+.rehab-banner {
+  margin-bottom: 22px;
+  padding: 16px 20px;
+  border-radius: 10px;
+  background: #E9F0EC;
+  border: 1px solid #C5DDD1;
+}
+
+.rehab-banner-kicker {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #006340;
+  margin-bottom: 5px;
+}
+
+.rehab-banner p {
+  font-size: 0.84rem;
+  color: var(--ink-black);
+  margin-bottom: 6px;
+}
+
+.rehab-points {
+  margin-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.81rem;
+  color: var(--ink-dark);
+  line-height: 1.45;
+}
+
 .women-banner {
   margin-bottom: 22px;
   padding: 15px 20px;
