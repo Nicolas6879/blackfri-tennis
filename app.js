@@ -1,4 +1,4 @@
-// Catálogo ZAP / ARCHIVE — Hombre (41–44 CO) + Mujer Chunky (35–38 CO) · Auditado 2026-11-27
+// Catálogo ZAP / ARCHIVE — Hombre (41–44 CO) + Mujer Chunky (35–38 CO) · Actualizado Cyber Monday 2026-11-30
 const PRODUCTS = [
   {
     "id": "ver-tr-vtex-1011c152-001",
@@ -19,8 +19,9 @@ const PRODUCTS = [
     "easyCleanScore": 7,
     "desc": "ASICS Trabuco Terra 3 Negro (-40% OFF oficial): silueta tech-trail liviana con espuma FF BLAST y tracción multidireccional para asfalto y sendero.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 10 US, 11 US"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas en stock hoy: 10 US, 11 US",
+    "statusReason": "Producto retirado hoy en tienda oficial"
   },
   {
     "id": "ver-tr-vtex-1011b976-101",
@@ -52,8 +53,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeName": "Amazon Prime Colombia",
     "currency": "USD",
-    "salePrice": 140.95,
-    "regularPrice": 151.11,
+    "salePrice": 138.35,
+    "regularPrice": 148.33,
     "url": "https://www.amazon.com/dp/B0B31B43WG",
     "image": "imagenes/ver-amz-tr-b0b31b43wg.jpg",
     "materials": "Malla técnica trail + Suela alta tracción",
@@ -74,8 +75,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeName": "Amazon Prime Colombia",
     "currency": "USD",
-    "salePrice": 100.15,
-    "regularPrice": 141.04,
+    "salePrice": 95.17,
+    "regularPrice": 138.44,
     "url": "https://www.amazon.com/dp/B0CLW7GBKB",
     "image": "imagenes/ver-amz-tr-b0clw7gbkb.jpg",
     "materials": "Membrana impermeable OutDry/GTX + Malla técnica trail + Suela alta tracción",
@@ -96,8 +97,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeName": "Amazon Prime Colombia",
     "currency": "USD",
-    "salePrice": 105.78,
-    "regularPrice": 141.04,
+    "salePrice": 103.83,
+    "regularPrice": 138.44,
     "url": "https://www.amazon.com/dp/B0CLWDVMFC",
     "image": "imagenes/ver-amz-tr-b0clwdvmfc.jpg",
     "materials": "Membrana impermeable OutDry/GTX + Malla técnica trail + Suela alta tracción",
@@ -118,8 +119,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeName": "Amazon Prime Colombia",
     "currency": "USD",
-    "salePrice": 98.22,
-    "regularPrice": 130.97,
+    "salePrice": 96.41,
+    "regularPrice": 128.55,
     "url": "https://www.amazon.com/dp/B0CLW24GC8",
     "image": "imagenes/ver-amz-tr-b0clw24gc8.jpg",
     "materials": "Membrana impermeable OutDry/GTX + Malla técnica trail + Suela alta tracción",
@@ -140,8 +141,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeName": "Amazon Prime Colombia",
     "currency": "USD",
-    "salePrice": 129.44,
-    "regularPrice": 141.04,
+    "salePrice": 127.06,
+    "regularPrice": 138.44,
     "url": "https://www.amazon.com/dp/B0FX7P5ZXG",
     "image": "imagenes/ver-amz-tr-b0fx7p5zxg.jpg",
     "materials": "Membrana impermeable OutDry/GTX + Malla técnica trail + Suela alta tracción",
@@ -195,8 +196,9 @@ const PRODUCTS = [
     "easyCleanScore": 7,
     "desc": "Nike ACG Pegasus Trail con espuma ReactX ultrasuave y diseño trail moderno súper versátil para asfalto y aventura.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 43 CO"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas en stock hoy: 43 CO",
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-tr-daf-ni010shy5j0aco",
@@ -217,8 +219,9 @@ const PRODUCTS = [
     "easyCleanScore": 7,
     "desc": "Nike ACG Zegama con súper-espuma ZoomX + suela Vibram Megagrip (la misma suela tope de gama del Merrell SpeedARC Matis) al -50% OFF.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 43 CO"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 43 CO",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-tr-daf-ni010shya6xdco",
@@ -382,7 +385,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 194900,
+    "salePrice": 224900,
     "regularPrice": 299900,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Senderismo-adidas-TERREX-Rockadia-Negro-2846186.html",
     "image": "imagenes/ver-tr-daf-ad858shyazv5co.jpg",
@@ -404,7 +407,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 246900,
+    "salePrice": 284900,
     "regularPrice": 379900,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Senderismo-adidas-TERREX-Anylander-Cafe-2865387.html",
     "image": "imagenes/ver-tr-daf-ad858shyal9wco.jpg",
@@ -426,7 +429,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 246900,
+    "salePrice": 284900,
     "regularPrice": 379900,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Outdoor-adidas-TERREX-Anylander-Negro-2611448.html",
     "image": "imagenes/ver-tr-daf-ad858shyg0zrco.jpg",
@@ -448,7 +451,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 226900,
+    "salePrice": 261900,
     "regularPrice": 349900,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Trail-Running-adidas-TERREX-Tracefinder-Negro-2701328.html",
     "image": "imagenes/ver-tr-daf-ad858shye7n7co.jpg",
@@ -470,7 +473,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 291900,
+    "salePrice": 336900,
     "regularPrice": 449900,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Trail-Running-adidas-TERREX-Agravic-LT-Blanco-2849195.html",
     "image": "imagenes/ver-tr-daf-ad858shyaxjoco.jpg",
@@ -492,7 +495,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 251900,
+    "salePrice": 276900,
     "regularPrice": 369900,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Trail-Running-new-balance-410-V9-Gris-2882679.html",
     "image": "imagenes/ver-tr-daf-ne185shya3pkco.jpg",
@@ -514,7 +517,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 253900,
+    "salePrice": 276900,
     "regularPrice": 369900,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Trail-Running-new-balance-410-V9-Negro-2882682.html",
     "image": "imagenes/ver-tr-daf-ne185shya3phco.jpg",
@@ -526,7 +529,7 @@ const PRODUCTS = [
     "desc": "New Balance 410 V9 estilo outdoor-tech con suela AT Tread todoterreno y mediasuela suave para uso diario.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 42 CO, 42.5 CO, 43 CO"
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 42 CO, 42.5 CO"
   },
   {
     "id": "ver-amz-rbk-b09hjgp92r",
@@ -536,8 +539,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeName": "Amazon Prime Colombia",
     "currency": "USD",
-    "salePrice": 101.75,
-    "regularPrice": 101.75,
+    "salePrice": 99.88,
+    "regularPrice": 99.88,
     "url": "https://www.amazon.com/dp/B09HJGP92R",
     "image": "imagenes/ver-amz-rbk-b09hjgp92r.jpg",
     "materials": "Malla trail reforzada + Mediasuela Reebok Zig / DMX / FuelFoam + Suela tacos todoterreno",
@@ -558,8 +561,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeName": "Amazon Prime Colombia",
     "currency": "USD",
-    "salePrice": 134.69,
-    "regularPrice": 161.12,
+    "salePrice": 131.35,
+    "regularPrice": 158.15,
     "url": "https://www.amazon.com/dp/B0CY3K9PFC",
     "image": "imagenes/ver-amz-rbk-b0cy3k9pfc.jpg",
     "materials": "Malla trail reforzada + Mediasuela Reebok Zig / DMX / FuelFoam + Suela tacos todoterreno",
@@ -580,8 +583,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeName": "Amazon Prime Colombia",
     "currency": "USD",
-    "salePrice": 68.68,
-    "regularPrice": 68.68,
+    "salePrice": 65.02,
+    "regularPrice": 65.02,
     "url": "https://www.amazon.com/dp/B08NV7C76P",
     "image": "imagenes/ver-amz-rbk-b08nv7c76p.jpg",
     "materials": "Malla trail reforzada + Mediasuela Reebok Zig / DMX / FuelFoam + Suela tacos todoterreno",
@@ -602,8 +605,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeName": "Amazon Prime Colombia",
     "currency": "USD",
-    "salePrice": 118.09,
-    "regularPrice": 118.09,
+    "salePrice": 115.91,
+    "regularPrice": 115.91,
     "url": "https://www.amazon.com/dp/B0C77Z5BPY",
     "image": "imagenes/ver-amz-rbk-b0c77z5bpy.jpg",
     "materials": "Malla trail reforzada + Mediasuela Reebok Zig / DMX / FuelFoam + Suela tacos todoterreno",
@@ -624,8 +627,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeName": "Amazon Prime Colombia",
     "currency": "USD",
-    "salePrice": 125.73,
-    "regularPrice": 125.73,
+    "salePrice": 123.38,
+    "regularPrice": 123.38,
     "url": "https://www.amazon.com/dp/B0G2C2F8RD",
     "image": "imagenes/ver-amz-rbk-b0g2c2f8rd.jpg",
     "materials": "Malla trail reforzada + Mediasuela Reebok Zig / DMX / FuelFoam + Suela tacos todoterreno",
@@ -646,8 +649,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeName": "Amazon Prime Colombia",
     "currency": "USD",
-    "salePrice": 112.56,
-    "regularPrice": 112.56,
+    "salePrice": 110.49,
+    "regularPrice": 110.49,
     "url": "https://www.amazon.com/dp/B0D5D77GR8",
     "image": "imagenes/ver-amz-rbk-b0d5d77gr8.jpg",
     "materials": "Malla trail reforzada + Mediasuela Reebok Zig / DMX / FuelFoam + Suela tacos todoterreno",
@@ -668,8 +671,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeName": "Amazon Prime Colombia",
     "currency": "USD",
-    "salePrice": 90.66,
-    "regularPrice": 90.66,
+    "salePrice": 88.99,
+    "regularPrice": 88.99,
     "url": "https://www.amazon.com/dp/B0BJSB2JF1",
     "image": "imagenes/ver-amz-rbk-b0bjsb2jf1.jpg",
     "materials": "Malla trail reforzada + Mediasuela Reebok Zig / DMX / FuelFoam + Suela tacos todoterreno",
@@ -690,7 +693,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 258900,
+    "salePrice": 239900,
     "regularPrice": 399900,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestyle-Reebok-Glide-Dmx-Blanco-2688581.html",
     "image": "imagenes/ver-daf-re059shyedh2co.jpg",
@@ -712,7 +715,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 251900,
+    "salePrice": 239900,
     "regularPrice": 359900,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestyle-Reebok-Glide-Dmx-Blanco-2701193.html",
     "image": "imagenes/ver-daf-re059shye7quco.jpg",
@@ -745,8 +748,9 @@ const PRODUCTS = [
     "easyCleanScore": 8,
     "desc": "Línea Reebok Zig (Dynamica / Futaura) con mediasuela geométrica en zigzag FuelFoam que aporta rebote, estética futurista y excelente relación calidad-precio.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41.5 CO"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas en stock hoy: 41.5 CO",
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-daf-re059shyb4bsco",
@@ -768,7 +772,7 @@ const PRODUCTS = [
     "desc": "Línea Reebok Zig (Dynamica / Futaura) con mediasuela geométrica en zigzag FuelFoam que aporta rebote, estética futurista y excelente relación calidad-precio.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 10 US, 10.5 US"
+    "verifiedSizes": "Tallas en stock hoy: 10 US"
   },
   {
     "id": "ver-daf-re059shyb4brco",
@@ -811,8 +815,9 @@ const PRODUCTS = [
     "easyCleanScore": 7,
     "desc": "Reebok Floatzig 2 (-44% OFF oficial) con geometría Zig en espuma Floatride Energy súper elástica: estética futurista y pisada ultra suave.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 11 US"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas en stock hoy: 11 US",
+    "statusReason": "Producto retirado hoy en tienda oficial"
   },
   {
     "id": "ver-rbk-100225503",
@@ -833,8 +838,9 @@ const PRODUCTS = [
     "easyCleanScore": 7,
     "desc": "Reebok Floatzig 2 (-44% OFF oficial) con geometría Zig en espuma Floatride Energy súper elástica: estética futurista y pisada ultra suave.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 11 US"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas en stock hoy: 11 US",
+    "statusReason": "Producto retirado hoy en tienda oficial"
   },
   {
     "id": "ver-rbk-100225502",
@@ -856,7 +862,7 @@ const PRODUCTS = [
     "desc": "Reebok Floatzig 2 (-44% OFF oficial) con geometría Zig en espuma Floatride Energy súper elástica: estética futurista y pisada ultra suave.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 10 US, 10.5 US, 11 US"
+    "verifiedSizes": "Tallas en stock hoy: 10.5 US, 11 US"
   },
   {
     "id": "ver-rbk-100263819",
@@ -943,8 +949,9 @@ const PRODUCTS = [
     "easyCleanScore": 8,
     "desc": "Silueta outdoor-tech Reebok Base Trail Low en azul con estética trail urbana similar a Merrell SpeedARC, mediasuela EVA amortiguada y suela dentada de alta tracción.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41.5 CO (10.5 US)"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas en stock hoy: 41.5 CO (10.5 US)",
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-daf-re059shya1omco",
@@ -966,7 +973,7 @@ const PRODUCTS = [
     "desc": "Silueta outdoor-tech Reebok Base Trail Low en verde oliva con perfil trail escultórico, mediasuela EVA ligera y tacos todoterreno para ciudad o caminata.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41 CO (10 US), 41.5 CO (10.5 US), 42 CO (11 US)"
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO"
   },
   {
     "id": "ver-halo-daf-un070shyd5i7co",
@@ -1010,7 +1017,7 @@ const PRODUCTS = [
     "desc": "Diseño escultórico de la familia UA Halo con chasis de soporte de arco integrado y amortiguación HOVR+ ultrasuave para caminar y correr todo el día.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 43 CO"
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO"
   },
   {
     "id": "ver-halo-daf-ni010shy5iz1co",
@@ -1020,7 +1027,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 653900,
+    "salePrice": 435900,
     "regularPrice": 1089950,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestyle-NIKE-Air-Max-Dn8-Negro-2914734.html",
     "image": "imagenes/ver-halo-daf-ni010shy5iz1co.jpg",
@@ -1032,7 +1039,7 @@ const PRODUCTS = [
     "desc": "Nike Air Max Dn8 con sistema Dynamic Air de 8 tubos presurizados a lo largo de toda la planta: máxima expresión escultórica y futurista.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 43 CO"
+    "verifiedSizes": "Tallas en stock hoy: 41 CO"
   },
   {
     "id": "ver-halo-daf-ni010shy5izrco",
@@ -1053,8 +1060,9 @@ const PRODUCTS = [
     "easyCleanScore": 7,
     "desc": "Nike Air Max Dn8 con sistema Dynamic Air de 8 tubos presurizados a lo largo de toda la planta: máxima expresión escultórica y futurista.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 43 CO"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 43 CO",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-halo-daf-un070shyekw4co",
@@ -1097,8 +1105,9 @@ const PRODUCTS = [
     "easyCleanScore": 7,
     "desc": "Tenis futuristas tipo calcetín de la línea UA Phantom con cuello tejido moldeado, contrafuerte escultórico 3D y amortiguación UA HOVR.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41 CO"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-halo-daf-un070shyd5j8co",
@@ -1119,8 +1128,9 @@ const PRODUCTS = [
     "easyCleanScore": 8,
     "desc": "Tenis futuristas tipo calcetín de la línea UA Phantom con cuello tejido moldeado, contrafuerte escultórico 3D y amortiguación UA HOVR.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 42 CO, 42.5 CO"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas en stock hoy: 42 CO, 42.5 CO",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-halo-daf-un070shybrk8co",
@@ -1141,8 +1151,9 @@ const PRODUCTS = [
     "easyCleanScore": 7,
     "desc": "Tenis futuristas tipo calcetín de la línea UA Phantom con cuello tejido moldeado, contrafuerte escultórico 3D y amortiguación UA HOVR.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41 CO"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-halo-daf-un070shybrigco",
@@ -1186,7 +1197,7 @@ const PRODUCTS = [
     "desc": "Reebok Floatzig 2 con geometría Zig escultórica en espuma Floatride Energy súper elástica: look futurista con pisada muy suave.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 10 US, 11 US"
+    "verifiedSizes": "Tallas en stock hoy: 10 US"
   },
   {
     "id": "ver-halo-vtex-1203a892-400",
@@ -1230,7 +1241,7 @@ const PRODUCTS = [
     "desc": "Silueta escultórica y tecnológica de ASICS SportStyle con cápsulas visibles Scutoid GEL / amortiguación FF BLAST PLUS y estética futurista.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 10 US, 11 US"
+    "verifiedSizes": "Tallas en stock hoy: 10 US, 10.5 US, 11 US"
   },
   {
     "id": "ver-halo-daf-un070shy5ux7co",
@@ -1252,7 +1263,7 @@ const PRODUCTS = [
     "desc": "Silueta aerodinámica UA Flow Velociti sin suela de caucho pesada: espuma UA Flow de una sola pieza ultraligera, reactiva y futurista.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 43 CO"
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO"
   },
   {
     "id": "ver-halo-daf-un070shyb5hjco",
@@ -1273,8 +1284,9 @@ const PRODUCTS = [
     "easyCleanScore": 7,
     "desc": "Silueta aerodinámica UA Flow Velociti sin suela de caucho pesada: espuma UA Flow de una sola pieza ultraligera, reactiva y futurista.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41 CO"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO",
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-halo-daf-un070shyekuwco",
@@ -1295,8 +1307,9 @@ const PRODUCTS = [
     "easyCleanScore": 7,
     "desc": "Silueta futurista y escultórica verificada hoy (-50% OFF) en Dafiti Colombia.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41 CO"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-halo-daf-ne185shybkzkco",
@@ -1306,7 +1319,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 481900,
+    "salePrice": 722900,
     "regularPrice": 964900,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestyle-new-balance-9060-Negro-2818815.html",
     "image": "imagenes/ver-halo-daf-ne185shybkzkco.jpg",
@@ -1328,7 +1341,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 439900,
+    "salePrice": 615900,
     "regularPrice": 879900,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestyle-new-balance-9060-Rojo-2818817.html",
     "image": "imagenes/ver-halo-daf-ne185shybkzico.jpg",
@@ -1350,7 +1363,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 466900,
+    "salePrice": 700900,
     "regularPrice": 934900,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestyle-new-balance-1906R-Cafe-2818804.html",
     "image": "imagenes/ver-halo-daf-ne185shybkzvco.jpg",
@@ -1362,7 +1375,7 @@ const PRODUCTS = [
     "desc": "New Balance 1906R estilo tech-runner Y2K con jaula metálica N-Lock, soporte Stability Web y amortiguación ACTEVA LITE + N-ergy.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 43 CO"
+    "verifiedSizes": "Tallas en stock hoy: 43 CO"
   },
   {
     "id": "ver-halo-daf-ne185shybxd4co",
@@ -1405,8 +1418,9 @@ const PRODUCTS = [
     "easyCleanScore": 7,
     "desc": "Suela geométrica Reebok Zig en zigzag diseñada para devolver energía con perfil agresivo y futurista.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41.5 CO"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas en stock hoy: 41.5 CO",
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-halo-daf-ni010shy5j2kco",
@@ -1427,8 +1441,9 @@ const PRODUCTS = [
     "easyCleanScore": 7,
     "desc": "Silueta futurista y escultórica verificada hoy (-40% OFF) en Dafiti Colombia.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41 CO"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO",
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-halo-daf-ni010shy5j9cco",
@@ -1438,7 +1453,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 539900,
+    "salePrice": 449900,
     "regularPrice": 899950,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestyle-NIKE-Shox-R4-Plateado-2914655.html",
     "image": "imagenes/ver-halo-daf-ni010shy5j9cco.jpg",
@@ -1450,7 +1465,7 @@ const PRODUCTS = [
     "desc": "Silueta futurista y escultórica verificada hoy (-40% OFF) en Dafiti Colombia.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 43 CO"
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO"
   },
   {
     "id": "ver-halo-daf-ni010shy5j2uco",
@@ -1460,7 +1475,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 539900,
+    "salePrice": 449900,
     "regularPrice": 899900,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestyle-NIKE-Shox-R4-Rojo-2914457.html",
     "image": "imagenes/ver-halo-daf-ni010shy5j2uco.jpg",
@@ -1482,7 +1497,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 643900,
+    "salePrice": 750900,
     "regularPrice": 1073000,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestylenew-balance-9060-Negro-2784881.html",
     "image": "imagenes/ver-halo-daf-ne185shycb22co.jpg",
@@ -1664,7 +1679,8 @@ const PRODUCTS = [
     "desc": "🩺 Confort experto: Espuma supercrítica NITROFOAM™ + suela PUMAGRIP: altísima calificación de expertos en confort y agarre en mojado.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco2212963737.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-co-asics-1203a388-021",
@@ -1687,7 +1703,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 10 US, 10.5 US, 11 US",
+    "verifiedSizes": "Tallas en stock hoy: 10.5 US, 11 US",
     "fitTip": "Stock REAL verificado hoy en tu talla: 10.5 US, 11 US. Compra directa en Colombia con cambio local.",
     "desc": "Descuento oficial en vivo (-49% OFF) con inventario real confirmado hoy en talla 10.5 US, 11 US.",
     "source": "En Vivo · Stock 10.5/11",
@@ -1720,7 +1736,8 @@ const PRODUCTS = [
     "desc": "🩺 Confort experto: Espuma supercrítica PWRRUN PB + plantilla SRS recomendada por expertos por no apelmazarse en turnos largos.",
     "source": "Apify · Amazon CO",
     "image": "imagenes/ver-amz-b0djwpdygz.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Agotado o sin envío disponible hoy en Amazon CO"
   },
   {
     "id": "ver-co-asics-1011c052-405",
@@ -1743,7 +1760,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 10 US, 10.5 US, 11 US",
+    "verifiedSizes": "Tallas en stock hoy: 11 US",
     "fitTip": "Stock REAL verificado hoy en tu talla: 10.5 US, 11 US. Compra directa en Colombia con cambio local.",
     "desc": "🩺 Confort experto: Certificado de estabilidad podológica: 4D Guidance System + FF BLAST+ ECO + PureGEL. Ideal pie plano o 10h+ de pie.",
     "source": "En Vivo · Stock 10.5/11",
@@ -1832,7 +1849,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-45% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 10.5, 11.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco1976425611.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-co-asics-1011c056-004",
@@ -1855,7 +1873,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 10.5 US, 11 US",
+    "verifiedSizes": "Tallas en stock hoy: 11 US",
     "fitTip": "Stock REAL verificado hoy en tu talla: 10.5 US, 11 US. Compra directa en Colombia con cambio local.",
     "desc": "🩺 Confort experto: Recomendado por podólogos para soporte moderado diario: 3D Guidance + FF BLAST+ + PureGEL.",
     "source": "En Vivo · Stock 10.5/11",
@@ -1888,7 +1906,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-42% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 10.5, 11.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco3058409082.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-co-asics-1203a471-024",
@@ -1939,7 +1958,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 10 US",
+    "verifiedSizes": "Tallas en stock hoy: 10 US, 11 US",
     "fitTip": "Stock REAL verificado hoy en tu talla: 10.5 US. Compra directa en Colombia con cambio local.",
     "desc": "Descuento oficial en vivo (-40% OFF) con inventario real confirmado hoy en talla 10.5 US.",
     "source": "En Vivo · Stock 10.5/11",
@@ -1972,7 +1991,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-40% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 10.5, 11.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco1835942723.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-ml-mco4480013020",
@@ -2000,7 +2020,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-40% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 10.5 US, 11 US.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco4480013020.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-ml-mco1764339347",
@@ -2028,7 +2049,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-40% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 10.5 US, 11 US.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco1764339347.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-ml-mco2417630448",
@@ -2056,7 +2078,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-40% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 10.5 US, 11 US.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco2417630448.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-co-nike-hq2592-702",
@@ -2084,7 +2107,8 @@ const PRODUCTS = [
     "desc": "🩺 Confort experto: Triple capa máxima de Nike (ZoomX + unidad Air Zoom esculpida de largo completo + ReactX).",
     "source": "En Vivo · Stock 10.5/11",
     "image": "imagenes/ver-co-nike-hq2592-702.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-co-nike-fj9509-111",
@@ -2112,7 +2136,8 @@ const PRODUCTS = [
     "desc": "🩺 Confort experto: Puntera más espaciosa + espuma Cushlon 3.0 + unidad Nike Air de longitud completa.",
     "source": "En Vivo · Stock 10.5/11",
     "image": "imagenes/ver-co-nike-fj9509-111.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Producto retirado hoy en tienda oficial"
   },
   {
     "id": "ver-co-asics-1011c127-300",
@@ -2135,7 +2160,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 10 US, 10.5 US, 11 US",
+    "verifiedSizes": "Tallas en stock hoy: 10 US, 10.5 US",
     "fitTip": "Stock REAL verificado hoy en tu talla: 10.5 US, 11 US. Compra directa en Colombia con cambio local.",
     "desc": "🩺 Confort experto: Buque insignia de máxima amortiguación neutra de ASICS (FF BLAST+ + PureGEL): sensación nube todo el día.",
     "source": "En Vivo · Stock 10.5/11",
@@ -2280,7 +2305,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-40% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 10.5, 11.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco4630363918.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-ml-mco1953437169",
@@ -2308,7 +2334,8 @@ const PRODUCTS = [
     "desc": "🩺 Confort experto: Entresuela Cloudfoam Flex extra mullida diseñada específicamente para confort al caminar todo el día.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco1953437169.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-ml-mco1953422859",
@@ -2336,7 +2363,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-40% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 10.5 US, 11 US.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco1953422859.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-ml-mco4479926964",
@@ -2364,7 +2392,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-39% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 10.5 US.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco4479926964.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-ml-mco1367285709",
@@ -2392,7 +2421,8 @@ const PRODUCTS = [
     "desc": "🩺 Confort experto: Entresuela Fresh Foam acolchada + talón ergonómico Ultra Heel súper cómodo para uso prolongado.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco1367285709.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-amz-b098kh1p14",
@@ -2403,8 +2433,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeGroup": "AMAZON",
     "currency": "USD",
-    "salePrice": 92.63,
-    "regularPrice": 146.08,
+    "salePrice": 89.94,
+    "regularPrice": 143.39,
     "discount": 37,
     "url": "https://www.amazon.com/dp/B098KH1P14?th=1&psc=1",
     "sku": "ASIN: B098KH1P14",
@@ -2504,7 +2534,8 @@ const PRODUCTS = [
     "desc": "Descuento oficial en vivo (-32% OFF) con inventario real confirmado hoy en talla 11 US.",
     "source": "En Vivo · Stock 10.5/11",
     "image": "imagenes/ver-co-asics-1203a542-108.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-co-asics-1203a542-001",
@@ -2616,7 +2647,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-30% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 11.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco3567976150.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-ml-mco4383092744",
@@ -2644,7 +2676,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-30% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 10.5, 11.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco4383092744.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-ml-mco2250257725",
@@ -2672,7 +2705,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-30% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 42.5 EU, 43 EU, 44 EU.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco2250257725.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-ml-mco1469945163",
@@ -2700,7 +2734,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-30% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 11.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco1469945163.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-ml-mco1932131303",
@@ -2728,7 +2763,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-30% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 10.5, 11.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco1932131303.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-amz-b0d7qsh7dw",
@@ -2739,8 +2775,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeGroup": "AMAZON",
     "currency": "USD",
-    "salePrice": 70.52,
-    "regularPrice": 100.74,
+    "salePrice": 88.99,
+    "regularPrice": 98.89,
     "discount": 30,
     "url": "https://www.amazon.com/dp/B0D7QSH7DW?th=1&psc=1",
     "sku": "ASIN: B0D7QSH7DW",
@@ -2795,8 +2831,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeGroup": "AMAZON",
     "currency": "USD",
-    "salePrice": 123.91,
-    "regularPrice": 171.21,
+    "salePrice": 121.63,
+    "regularPrice": 168.06,
     "discount": 28,
     "url": "https://www.amazon.com/dp/B0D3FKM773?th=1&psc=1",
     "sku": "ASIN: B0D3FKM773",
@@ -2823,8 +2859,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeGroup": "AMAZON",
     "currency": "USD",
-    "salePrice": 127.94,
-    "regularPrice": 176.3,
+    "salePrice": 125.59,
+    "regularPrice": 173.05,
     "discount": 27,
     "url": "https://www.amazon.com/dp/B0CPRPXV9Q?th=1&psc=1",
     "sku": "ASIN: B0CPRPXV9Q",
@@ -2851,8 +2887,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeGroup": "AMAZON",
     "currency": "USD",
-    "salePrice": 149.56,
-    "regularPrice": 201.48,
+    "salePrice": 138.49,
+    "regularPrice": 197.77,
     "discount": 26,
     "url": "https://www.amazon.com/dp/B0F9Z2C279?th=1&psc=1",
     "sku": "ASIN: B0F9Z2C279",
@@ -2896,7 +2932,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-26% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 10.5 US, 11 US.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco2265939391.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-amz-b0fjtdrs6f",
@@ -2907,8 +2944,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeGroup": "AMAZON",
     "currency": "USD",
-    "salePrice": 179.32,
-    "regularPrice": 179.32,
+    "salePrice": 176.02,
+    "regularPrice": 176.02,
     "discount": 26,
     "url": "https://www.amazon.com/dp/B0FJTDRS6F?th=1&psc=1",
     "sku": "ASIN: B0FJTDRS6F",
@@ -2925,7 +2962,7 @@ const PRODUCTS = [
     "source": "Apify · Amazon CO",
     "image": "imagenes/merrell-speedarc-matis.jpg",
     "dealStatus": "no_discount",
-    "statusReason": "Sin descuento hoy en Amazon ($179.32 USD precio regular)"
+    "statusReason": "Sin descuento hoy en Amazon ($176.02 USD precio regular)"
   },
   {
     "id": "ver-amz-b0d2dkrhqc",
@@ -2936,8 +2973,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeGroup": "AMAZON",
     "currency": "USD",
-    "salePrice": 120.88,
-    "regularPrice": 141.04,
+    "salePrice": 138.44,
+    "regularPrice": 138.44,
     "discount": 25,
     "url": "https://www.amazon.com/dp/B0D2DKRHQC?th=1&psc=1",
     "sku": "ASIN: B0D2DKRHQC",
@@ -2953,7 +2990,8 @@ const PRODUCTS = [
     "desc": "🩺 Confort experto: Espuma ReactX duradera + doble cápsula Air Zoom: soporte elástico equilibrado que no se vence tras horas de pie.",
     "source": "Apify · Amazon CO",
     "image": "imagenes/ver-amz-b0d2dkrhqc.jpg",
-    "dealStatus": "active"
+    "dealStatus": "no_discount",
+    "statusReason": "Sin descuento hoy en Amazon ($138.44 USD precio regular)"
   },
   {
     "id": "ver-amz-b0ggjvt6db",
@@ -2964,8 +3002,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeGroup": "AMAZON",
     "currency": "USD",
-    "salePrice": 133.27,
-    "regularPrice": 161.19,
+    "salePrice": 139.9,
+    "regularPrice": 158.22,
     "discount": 24,
     "url": "https://www.amazon.com/dp/B0GGJVT6DB?th=1&psc=1",
     "sku": "ASIN: B0GGJVT6DB",
@@ -2992,8 +3030,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeGroup": "AMAZON",
     "currency": "USD",
-    "salePrice": 115.7,
-    "regularPrice": 151.06,
+    "salePrice": 113.96,
+    "regularPrice": 148.28,
     "discount": 24,
     "url": "https://www.amazon.com/dp/B0CZF3TDB3?th=1&psc=1",
     "sku": "ASIN: B0CZF3TDB3",
@@ -3037,7 +3075,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-23% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 10.5 US, 11 US.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco1764300735.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-co-nike-cd6404-107",
@@ -3060,7 +3099,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 10 US, 10.5 US",
+    "verifiedSizes": "Tallas en stock hoy: 10 US",
     "fitTip": "Stock REAL verificado hoy en tu talla: 10.5 US. Compra directa en Colombia con cambio local.",
     "desc": "Descuento oficial en vivo (-20% OFF) con inventario real confirmado hoy en talla 10.5 US.",
     "source": "En Vivo · Stock 10.5/11",
@@ -3233,7 +3272,8 @@ const PRODUCTS = [
     "desc": "Descuento oficial en vivo (-20% OFF) con inventario real confirmado hoy en talla 11 US.",
     "source": "En Vivo · Stock 10.5/11",
     "image": "imagenes/ver-co-reebok-100276216.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Producto retirado hoy en tienda oficial"
   },
   {
     "id": "ver-co-reebok-100276217",
@@ -3317,7 +3357,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-20% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 10.5 US, 11 US.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco1833898989.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-co-asics-1011c143-402",
@@ -3457,7 +3498,8 @@ const PRODUCTS = [
     "desc": "🩺 Confort experto: Espuma supercrítica HOKA ligera con geometría MetaRocker que suaviza la transición talón-punta.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml-mco2051282593.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-co-reebok-100263846",
@@ -3508,7 +3550,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 10 US, 10.5 US",
+    "verifiedSizes": "Tallas en stock hoy: 10.5 US",
     "fitTip": "Stock REAL verificado hoy en tu talla: 10.5 US. Compra directa en Colombia con cambio local.",
     "desc": "Descuento oficial en vivo (-20% OFF) con inventario real confirmado hoy en talla 10.5 US.",
     "source": "En Vivo · Stock 10.5/11",
@@ -3580,8 +3622,8 @@ const PRODUCTS = [
     "store": "Amazon Prime Colombia",
     "storeGroup": "AMAZON",
     "currency": "USD",
-    "salePrice": 160.91,
-    "regularPrice": 160.91,
+    "salePrice": 158.07,
+    "regularPrice": 158.07,
     "discount": 18,
     "url": "https://www.amazon.com/dp/B0GGJ5XZZ1?th=1&psc=1",
     "sku": "ASIN: B0GGJ5XZZ1",
@@ -3598,7 +3640,7 @@ const PRODUCTS = [
     "source": "Apify · Amazon CO",
     "image": "imagenes/ver-amz-b0ggj5xzz1.jpg",
     "dealStatus": "no_discount",
-    "statusReason": "Sin descuento hoy en Amazon ($160.91 USD precio regular)"
+    "statusReason": "Sin descuento hoy en Amazon ($158.07 USD precio regular)"
   },
   {
     "id": "ver-amz-b0f6478jjr",
@@ -3638,7 +3680,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 359900,
+    "salePrice": 239900,
     "regularPrice": 599900,
     "discount": 60,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestyle-NIKE-Field-General-Verde-2886016.html",
@@ -3806,7 +3848,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 144900,
+    "salePrice": 149900,
     "regularPrice": 289900,
     "discount": 52,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestyle-Nautica-Clark-Beige-2866948.html",
@@ -3818,7 +3860,7 @@ const PRODUCTS = [
     "cleaning": "Alta",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 43 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41.5 CO, 42 CO, 43 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 43 CO (equiv. 10.5–11 US).",
     "desc": "Oferta real verificada hoy (-52% OFF) en Dafiti Colombia con disponibilidad inmediata en 43 CO.",
     "source": "Dafiti CO · En Vivo",
@@ -3935,7 +3977,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-50% OFF) en Dafiti Colombia con disponibilidad inmediata en 43 CO.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-dafiti-ni010shybbfrco.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-dafiti-un070shyda8cco",
@@ -3963,7 +4006,8 @@ const PRODUCTS = [
     "desc": "🩺 Confort experto: Doble densidad UA HOVR+ de máxima amortiguación + acabado Storm repelente al agua para lluvia.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-dafiti-un070shyda8cco.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-dafiti-un070shyarblco",
@@ -4002,7 +4046,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 231900,
+    "salePrice": 291900,
     "regularPrice": 449900,
     "discount": 43,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestyle-asics-Skyhand-OG-Fucsia-2697177.html",
@@ -4014,7 +4058,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41.5 CO, 42 CO, 42.5 CO, 43 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 42.5 CO, 43 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 42.5 CO, 43 CO (equiv. 10.5–11 US).",
     "desc": "Oferta real verificada hoy (-43% OFF) en Dafiti Colombia con disponibilidad inmediata en 42.5 CO, 43 CO.",
     "source": "Dafiti CO · En Vivo",
@@ -4058,7 +4102,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 280900,
+    "salePrice": 338900,
     "regularPrice": 484900,
     "discount": 42,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestyle-new-balance-515-Marron-2863906.html",
@@ -4086,7 +4130,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 185900,
+    "salePrice": 186900,
     "regularPrice": 314900,
     "discount": 41,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-SKECHERS-Squad-Chaos-SR-Negro-2690024.html",
@@ -4126,7 +4170,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41.5 CO, 42 CO, 42.5 CO, 43 CO, 44 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41.5 CO, 42 CO, 43 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 42.5 CO, 43 CO (equiv. 10.5–11 US).",
     "desc": "Oferta real verificada hoy (-40% OFF) en Dafiti Colombia con disponibilidad inmediata en 42.5 CO, 43 CO.",
     "source": "Dafiti CO · En Vivo",
@@ -4198,7 +4242,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 199900,
+    "salePrice": 223900,
     "regularPrice": 319900,
     "discount": 38,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Running-new-balance-413-Negro-2769619.html",
@@ -4243,7 +4287,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-36% OFF) en Dafiti Colombia con disponibilidad inmediata en 42.5 CO, 43 CO, 44 CO.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-dafiti-pu879shy5sokco.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-dafiti-pu879shy5sm9co",
@@ -4266,7 +4311,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 42 CO, 42.5 CO, 43 CO, 44 CO",
+    "verifiedSizes": "Tallas en stock hoy: 42 CO, 42.5 CO, 43 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 42.5 CO, 43 CO, 44 CO (equiv. 10.5–11 US).",
     "desc": "Oferta real verificada hoy (-36% OFF) en Dafiti Colombia con disponibilidad inmediata en 42.5 CO, 43 CO, 44 CO.",
     "source": "Dafiti CO · En Vivo",
@@ -4294,7 +4339,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 43 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 43 CO (equiv. 10.5–11 US).",
     "desc": "Oferta real verificada hoy (-31% OFF) en Dafiti Colombia con disponibilidad inmediata en 43 CO.",
     "source": "Dafiti CO · En Vivo",
@@ -4322,7 +4367,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 10 US, 41 CO, 41.5 CO, 42 CO, 42.5 CO, 43 CO",
+    "verifiedSizes": "Tallas en stock hoy: 10 US, 41 CO, 41.5 CO, 42 CO, 43 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 42.5 CO, 43 CO (equiv. 10.5–11 US).",
     "desc": "Oferta real verificada hoy (-30% OFF) en Dafiti Colombia con disponibilidad inmediata en 42.5 CO, 43 CO.",
     "source": "Dafiti CO · En Vivo",
@@ -4378,7 +4423,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 42.5 CO, 43 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 42.5 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 42.5 CO, 43 CO (equiv. 10.5–11 US).",
     "desc": "Oferta real verificada hoy (-30% OFF) en Dafiti Colombia con disponibilidad inmediata en 42.5 CO, 43 CO.",
     "source": "Dafiti CO · En Vivo",
@@ -4394,7 +4439,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 260900,
+    "salePrice": 312900,
     "regularPrice": 416900,
     "discount": 27,
     "url": "https://www.dafiti.com.co/Tenis-new-balance-520-Negro-2707299.html",
@@ -4406,7 +4451,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 42 CO, 42.5 CO, 43 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 42 CO, 42.5 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 42.5 CO, 43 CO (equiv. 10.5–11 US).",
     "desc": "Oferta real verificada hoy (-27% OFF) en Dafiti Colombia con disponibilidad inmediata en 42.5 CO, 43 CO.",
     "source": "Dafiti CO · En Vivo",
@@ -4439,7 +4484,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-24% OFF) en Dafiti Colombia con disponibilidad inmediata en 43 CO.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-dafiti-ad858shyaq66co.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-dafiti-ad858shyaq6hco",
@@ -4467,7 +4513,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-24% OFF) en Dafiti Colombia con disponibilidad inmediata en 43 CO.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-dafiti-ad858shyaq6hco.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-dafiti-ad858shyaq6bco",
@@ -4495,7 +4542,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-20% OFF) en Dafiti Colombia con disponibilidad inmediata en 43 CO.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-dafiti-ad858shyaq6bco.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-dafiti-ad858shyaq6eco",
@@ -4523,7 +4571,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-20% OFF) en Dafiti Colombia con disponibilidad inmediata en 43 CO.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-dafiti-ad858shyaq6eco.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-dafiti-ad858shyaq78co",
@@ -4551,7 +4600,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-20% OFF) en Dafiti Colombia con disponibilidad inmediata en 43 CO.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-dafiti-ad858shyaq78co.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-dafiti-ad858shyapaeco",
@@ -4562,7 +4612,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 279900,
+    "salePrice": 279960,
     "regularPrice": 349950,
     "discount": 20,
     "url": "https://www.dafiti.com.co/Tenis-Entrenamiento-Gris-Adidas-Rapidmove-Go-M-Hombre-2859897.html",
@@ -4590,7 +4640,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 226900,
+    "salePrice": 261900,
     "regularPrice": 349900,
     "discount": 20,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Running-adidas-Performance-Duramo-SL-2-Fucsia-2888458.html",
@@ -4618,7 +4668,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 279900,
+    "salePrice": 279960,
     "regularPrice": 349950,
     "discount": 20,
     "url": "https://www.dafiti.com.co/Tenis-Running-Verde-Adidas-Runfalcon-6-Atr-Hombre-2858375.html",
@@ -4826,7 +4876,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 42.5 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41.5 CO, 42 CO, 42.5 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 42.5 CO (equiv. 10.5–11 US).",
     "desc": "Oferta real verificada hoy (-30% OFF) en Dafiti Colombia con disponibilidad inmediata en 42.5 CO.",
     "source": "Dafiti CO · En Vivo",
@@ -4882,7 +4932,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 10 US, 10.5 US",
+    "verifiedSizes": "Tallas en stock hoy: 10 US",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 10.5 US (equiv. 10.5–11 US).",
     "desc": "Oferta real verificada hoy (-30% OFF) en Dafiti Colombia con disponibilidad inmediata en 10.5 US.",
     "source": "Dafiti CO · En Vivo",
@@ -4994,7 +5044,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 10.5 US, 11 US",
+    "verifiedSizes": "Tallas en stock hoy: 11 US",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 10.5 US, 11 US (equiv. 10.5–11 US).",
     "desc": "Oferta real verificada hoy (-30% OFF) en Dafiti Colombia con disponibilidad inmediata en 10.5 US, 11 US.",
     "source": "Dafiti CO · En Vivo",
@@ -5055,7 +5105,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-11% OFF) en Dafiti Colombia con disponibilidad inmediata en 43 CO.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-dafiti-ad858shyaqgnco.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-dafiti-ad858shyaqg7co",
@@ -5083,7 +5134,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-11% OFF) en Dafiti Colombia con disponibilidad inmediata en 43 CO.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-dafiti-ad858shyaqg7co.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-ml41-mco2933605966",
@@ -5112,7 +5164,7 @@ const PRODUCTS = [
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml41-mco2933605966.jpg",
     "dealStatus": "soldout",
-    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US en Mercado Libre"
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-daf41-ad858shybnqjco",
@@ -5123,7 +5175,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 213900,
+    "salePrice": 246900,
     "regularPrice": 329900,
     "discount": 50,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestyle-adidas-Sportswear-VL-Court-30-Rosa-2815252.html",
@@ -5179,7 +5231,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 163900,
+    "salePrice": 223900,
     "regularPrice": 319900,
     "discount": 44,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Walking-SKECHERS-Go-Walk-Arch-Fit-N---Joy-Cullman-Azul-2795604.html",
@@ -5207,7 +5259,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 247900,
+    "salePrice": 248900,
     "regularPrice": 419900,
     "discount": 41,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-SKECHERS-Skech-Air-Extreme-V2-Blanco-2680366.html",
@@ -5219,7 +5271,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41.5 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 41 CO, 41.5 CO, 42 CO.",
     "desc": "🩺 Confort experto: Plantilla Air-Cooled Memory Foam® + cámara de aire Skech-Air + suela Goodyear® de alta tracción.",
     "source": "Dafiti CO · En Vivo",
@@ -5253,7 +5305,7 @@ const PRODUCTS = [
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml41-mco2331928433.jpg",
     "dealStatus": "soldout",
-    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US en Mercado Libre"
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-daf41-sk072shybfv2co",
@@ -5264,7 +5316,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 212900,
+    "salePrice": 258900,
     "regularPrice": 369900,
     "discount": 37,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Senderismo-SKECHERS-Hillcrest-20---Sabbaday-Falls-Negro-2825453.html",
@@ -5292,7 +5344,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 389900,
+    "salePrice": 486900,
     "regularPrice": 649900,
     "discount": 36,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestyle-adidas-Originals-Gazelle-Indoor-Verde-2744172.html",
@@ -5320,7 +5372,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 312900,
+    "salePrice": 287900,
     "regularPrice": 489900,
     "discount": 36,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Lifestyle-Reebok-Bb-4000-II-Azul-2838933.html",
@@ -5365,7 +5417,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-36% OFF) en Dafiti Colombia con disponibilidad inmediata en 41 CO.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-daf41-re059shye2hqco.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-daf41-re059shyedhaco",
@@ -5376,7 +5429,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 348900,
+    "salePrice": 304900,
     "regularPrice": 544900,
     "discount": 36,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Running-Reebok-Floatride-Energy-5-Blanco-2688577.html",
@@ -5388,7 +5441,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 42 CO",
+    "verifiedSizes": "Tallas en stock hoy: 42 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 41 CO, 42 CO.",
     "desc": "🩺 Confort experto: Espuma Floatride Energy elogiada por expertos por su suavidad, ligereza y durabilidad diaria.",
     "source": "Dafiti CO · En Vivo",
@@ -5421,7 +5474,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-35% OFF) en Dafiti Colombia con disponibilidad inmediata en 41 CO, 41.5 CO.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-daf41-sk072shya0qpco.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-daf41-re059shydll4co",
@@ -5477,7 +5531,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-33% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 41, 41.5.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml41-mco1269272983.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-daf41-re059shyczvzco",
@@ -5517,7 +5572,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 248900,
+    "salePrice": 279900,
     "regularPrice": 359900,
     "discount": 31,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Running-SKECHERS-Go-Run-Now---Specta-Gris-2861483.html",
@@ -5562,7 +5617,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-30% OFF) en Dafiti Colombia con disponibilidad inmediata en 41 CO, 41.5 CO.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-daf41-ad859shya48lco.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-daf41-ad859shyakhhco",
@@ -5618,7 +5674,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-30% OFF) en Dafiti Colombia con disponibilidad inmediata en 41 CO, 41.5 CO.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-daf41-ad859shya49nco.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-daf41-ad859shyajpzco",
@@ -5641,7 +5698,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 10 US, 41 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 41 CO.",
     "desc": "Oferta real verificada hoy (-30% OFF) en Dafiti Colombia con disponibilidad inmediata en 41 CO.",
     "source": "Dafiti CO · En Vivo",
@@ -5725,7 +5782,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 42 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 41 CO, 41.5 CO, 42 CO.",
     "desc": "Oferta real verificada hoy (-30% OFF) en Dafiti Colombia con disponibilidad inmediata en 41 CO, 41.5 CO, 42 CO.",
     "source": "Dafiti CO · En Vivo",
@@ -5741,7 +5798,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 384965,
+    "salePrice": 329970,
     "regularPrice": 549950,
     "discount": 30,
     "url": "https://www.dafiti.com.co/Tenis-Vinotinto-Adidas-Gazelle-Indoor-Rojo-2882215.html",
@@ -5753,7 +5810,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 41 CO, 41.5 CO, 42 CO.",
     "desc": "Oferta real verificada hoy (-30% OFF) en Dafiti Colombia con disponibilidad inmediata en 41 CO, 41.5 CO, 42 CO.",
     "source": "Dafiti CO · En Vivo",
@@ -5769,7 +5826,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 230900,
+    "salePrice": 197970,
     "regularPrice": 329950,
     "discount": 30,
     "url": "https://www.dafiti.com.co/Tenis-Azul-Adidas-VL-Court-30-Rosa-2908641.html",
@@ -5781,7 +5838,7 @@ const PRODUCTS = [
     "cleaning": "Alta",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 42.5 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 41 CO, 41.5 CO, 42 CO, 42.5 CO.",
     "desc": "Oferta real verificada hoy (-30% OFF) en Dafiti Colombia con disponibilidad inmediata en 41 CO, 41.5 CO, 42 CO, 42.5 CO.",
     "source": "Dafiti CO · En Vivo",
@@ -5797,7 +5854,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 209900,
+    "salePrice": 179970,
     "regularPrice": 299950,
     "discount": 30,
     "url": "https://www.dafiti.com.co/Tenis-Running-Rosa-Adidas-Runfalcon-6-Cloudfoam-Hombre-2858363.html",
@@ -5825,7 +5882,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 244900,
+    "salePrice": 209970,
     "regularPrice": 349950,
     "discount": 30,
     "url": "https://www.dafiti.com.co/Zapatilla-Y-Tenis-Running-Duramo-Adultos-Rosa-2882246.html",
@@ -5898,7 +5955,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-30% OFF) en Dafiti Colombia con disponibilidad inmediata en 10 US.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-daf41-va089shybz1ico.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-daf41-va089shyc2lxco",
@@ -5937,7 +5995,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 370930,
+    "salePrice": 391897,
     "regularPrice": 529900,
     "discount": 30,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Vans-Upland-Negro-Vans-2760441.html",
@@ -5982,7 +6040,8 @@ const PRODUCTS = [
     "desc": "Oferta real verificada hoy (-26% OFF) en Tienda Oficial ML con disponibilidad confirmada en talla 10 US, 11 US.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-ml41-mco4439613710.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-daf41-re059shyarwdco",
@@ -6021,7 +6080,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 293900,
+    "salePrice": 279900,
     "regularPrice": 399900,
     "discount": 25,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Running-Reebok-Fuel-Flex-Run-Gris-2917100.html",
@@ -6049,7 +6108,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 197900,
+    "salePrice": 189900,
     "regularPrice": 269900,
     "discount": 24,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Running-Running-Negro-Reebok-Road-Strider-2685489.html",
@@ -6077,7 +6136,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 221900,
+    "salePrice": 219900,
     "regularPrice": 289900,
     "discount": 23,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Casual-Reebok-Court-Clean-Blanco-2862452.html",
@@ -6089,7 +6148,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 42 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia en talla: 41 CO, 42 CO.",
     "desc": "Oferta real verificada hoy (-23% OFF) en Dafiti Colombia con disponibilidad inmediata en 41 CO, 42 CO.",
     "source": "Dafiti CO · En Vivo",
@@ -6133,7 +6192,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 145900,
+    "salePrice": 149900,
     "regularPrice": 199900,
     "discount": 23,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Running-Reebok-Ion-Flare-Negro-2916228.html",
@@ -6161,7 +6220,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 171900,
+    "salePrice": 179900,
     "regularPrice": 229900,
     "discount": 23,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Running-Reebok-Nuevo-Gris-2911473.html",
@@ -6189,7 +6248,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 249900,
+    "salePrice": 259900,
     "regularPrice": 324900,
     "discount": 23,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Outdoor-SKECHERS-Ridge-Oak-Negro-2835333.html",
@@ -6217,7 +6276,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 204900,
+    "salePrice": 199900,
     "regularPrice": 260900,
     "discount": 21,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Running-Reebok-Mundo-Blanco-2814730.html",
@@ -6341,13 +6400,12 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "41 CO, 41.5 CO, 42 CO, 43 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 42 CO, 43 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia: 41 CO, 41.5 CO, 42 CO, 43 CO.",
     "desc": "☁️ Confort nube / Foros: Nike Structure: soporte de arco estable con amortiguación elástica Cushlon/Air Zoom para uso prolongado.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-cld-daf-ni010shy5lgvco.jpg",
-    "dealStatus": "soldout",
-    "statusReason": "Enlace retirado o agotado hoy en Dafiti (HTTP 404)"
+    "dealStatus": "active"
   },
   {
     "id": "ver-cld-daf-ni010shy5lglco",
@@ -6358,7 +6416,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 317980,
+    "salePrice": 595900,
     "regularPrice": 794950,
     "discount": 60,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Nike-Structure-26-Verde-2911514.html",
@@ -6370,13 +6428,12 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "41 CO, 41.5 CO, 42 CO, 43 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 43 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia: 41 CO, 41.5 CO, 42 CO, 43 CO.",
     "desc": "☁️ Confort nube / Foros: Nike Structure: soporte de arco estable con amortiguación elástica Cushlon/Air Zoom para uso prolongado.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-cld-daf-ni010shy5lglco.jpg",
-    "dealStatus": "soldout",
-    "statusReason": "Enlace retirado o agotado hoy en Dafiti (HTTP 404)"
+    "dealStatus": "active"
   },
   {
     "id": "ver-cld-daf-ni010shy5m5wco",
@@ -6405,7 +6462,7 @@ const PRODUCTS = [
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-cld-daf-ni010shy5m5wco.jpg",
     "dealStatus": "soldout",
-    "statusReason": "Enlace retirado o agotado hoy en Dafiti (HTTP 404)"
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-cld-daf-ni010shy5m5vco",
@@ -6434,7 +6491,7 @@ const PRODUCTS = [
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-cld-daf-ni010shy5m5vco.jpg",
     "dealStatus": "soldout",
-    "statusReason": "Enlace retirado o agotado hoy en Dafiti (HTTP 404)"
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-cld-daf-ni010shy5i6kco",
@@ -6463,7 +6520,7 @@ const PRODUCTS = [
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-cld-daf-ni010shy5i6kco.jpg",
     "dealStatus": "soldout",
-    "statusReason": "Enlace retirado o agotado hoy en Dafiti (HTTP 404)"
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-cld-daf-un070shyfjehco",
@@ -6547,7 +6604,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: Nike Pegasus: combinación probada de espuma ReactX + Air Zoom que mantiene elasticidad todo el día.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-cld-daf-ni010shy5j00co.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-cld-ml-mco1494797803",
@@ -6575,7 +6633,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: New Balance Fresh Foam: plataforma acolchada de espuma suave de alta absorción de impacto muy valorada en foros para caminar todo el día.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-cld-ml-mco1494797803.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-cld-vtex-1011c221-400",
@@ -6603,7 +6662,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: ASICS GEL-Nimbus: el favorito de Reddit para suavidad con rebote (FF BLAST+ ECO + PureGEL sin sensación de hundirse).",
     "source": "En Vivo · Stock 10-11",
     "image": "imagenes/ver-cld-vtex-1011c221-400.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Agotado hoy en tallas 41–44 CO / 10–11 US"
   },
   {
     "id": "ver-cld-vtex-1012b899-700",
@@ -6659,7 +6719,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: ASICS GT-2000: estabilidad podológica 3D Guidance + FF BLAST+ + PureGEL.",
     "source": "En Vivo · Stock 10-11",
     "image": "imagenes/ver-cld-vtex-1011c056-400.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Producto retirado hoy en tienda oficial"
   },
   {
     "id": "ver-cld-daf-ad858shy5h5eco",
@@ -6716,7 +6777,7 @@ const PRODUCTS = [
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-cld-daf-ad858shy5h4ico.jpg",
     "dealStatus": "no_discount",
-    "statusReason": "Sin descuento hoy en Dafiti (volvió a precio regular)"
+    "statusReason": "Volvió a precio regular hoy en Dafiti"
   },
   {
     "id": "ver-cld-ml-mco1953582911",
@@ -6886,7 +6947,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: Nike Motiva: diseñado 100% para caminar con suela balancín gigante y ranuras Comfortgroove que absorben el golpe del talón.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-cld-daf-ni010shyaf7xco.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-cld-vtex-1011c156-400",
@@ -6942,7 +7004,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: New Balance Fresh Foam: plataforma acolchada de espuma suave de alta absorción de impacto muy valorada en foros para caminar todo el día.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-cld-ml-mco1433286359.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-cld-ml-mco1451532017",
@@ -6970,7 +7033,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: New Balance FuelCell Propel: espuma FuelCell súper elástica con placa de TPU que impulsa cada paso sin esfuerzo.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-cld-ml-mco1451532017.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-cld-daf-ni010shyaf7yco",
@@ -6998,7 +7062,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: Nike Motiva: diseñado 100% para caminar con suela balancín gigante y ranuras Comfortgroove que absorben el golpe del talón.",
     "source": "Dafiti CO · En Vivo",
     "image": "imagenes/ver-cld-daf-ni010shyaf7yco.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-cld-daf-as073shyau92co",
@@ -7009,7 +7074,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 430900,
+    "salePrice": 421900,
     "regularPrice": 649950,
     "discount": 34,
     "url": "https://www.dafiti.com.co/Tenis-Hombre-Running-asics-Gel-Cumulus-28-Gris-Claro-2853749.html",
@@ -7054,7 +7119,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: Mizuno Wave Sky: la línea más blanda y flotante de Mizuno (espuma ENERZY Core + ENERZY NXT sin placa rígida).",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-cld-ml-mco2058870891.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-cld-ml-mco2703820506",
@@ -7082,7 +7148,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: New Balance Fresh Foam X 1080: favorito en foros de podología y viajes; espuma ultra suave tipo nube con excelente estabilidad.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-cld-ml-mco2703820506.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-cld-daf-ad858shy5haxco",
@@ -7122,7 +7189,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 202900,
+    "salePrice": 173970,
     "regularPrice": 289950,
     "discount": 30,
     "url": "https://www.dafiti.com.co/Tenis-Gris-Adidas-Cloudfoam-Flex-Sock-Hombre-2867045.html",
@@ -7134,7 +7201,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia: 41 CO, 41.5 CO, 42 CO.",
     "desc": "☁️ Confort nube / Foros: Adidas Cloudfoam: mediasuela extra blanda orientada a comodidad inmediata al caminar.",
     "source": "Dafiti CO · En Vivo",
@@ -7150,7 +7217,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 279900,
+    "salePrice": 239970,
     "regularPrice": 399950,
     "discount": 30,
     "url": "https://www.dafiti.com.co/Tenis-Gris-Adidas-Cuxxion-Rapidfit-Cloudfoam-Hombre-2863416.html",
@@ -7162,7 +7229,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia: 41 CO, 41.5 CO.",
     "desc": "☁️ Confort nube / Foros: Adidas Cloudfoam: mediasuela extra blanda orientada a comodidad inmediata al caminar.",
     "source": "Dafiti CO · En Vivo",
@@ -7178,7 +7245,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 174900,
+    "salePrice": 149970,
     "regularPrice": 249950,
     "discount": 30,
     "url": "https://www.dafiti.com.co/Tenis-Lifestyle-Negro-Adidas-Cloudfoam-Flex-Beige-2867095.html",
@@ -7206,7 +7273,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 202900,
+    "salePrice": 173970,
     "regularPrice": 289950,
     "discount": 30,
     "url": "https://www.dafiti.com.co/Tenis-Negro-Adidas-Cloudfoam-Flex-Sock-Hombre-2866966.html",
@@ -7218,7 +7285,7 @@ const PRODUCTS = [
     "cleaning": "Media",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO, 42.5 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO, 42 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia: 41 CO, 41.5 CO, 42 CO, 42.5 CO.",
     "desc": "☁️ Confort nube / Foros: Adidas Cloudfoam: mediasuela extra blanda orientada a comodidad inmediata al caminar.",
     "source": "Dafiti CO · En Vivo",
@@ -7279,7 +7346,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: Adidas Supernova: línea con reconocimiento APMA, espuma supercrítica Dreamstrike+ (PEBA) y soporte Support Rods.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-cld-ml-mco3948632550.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-cld-ml-mco2882413406",
@@ -7307,7 +7375,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: New Balance Fresh Foam X Kaiha Road: la alternativa más económica de NB con el enorme colchón maximalista Fresh Foam X para caminar flotando.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-cld-ml-mco2882413406.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-cld-vtex-1012b916-020",
@@ -7363,7 +7432,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: HOKA Bondi: el estándar mundial de 'caminar sobre nubes' en Reddit (máximo volumen de espuma para concreto y turnos de 12h).",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-cld-ml-mco2051174567.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-cld-ml-mco1946290603",
@@ -7391,7 +7461,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: HOKA Clifton: sello podológico APMA + 42 mm de espuma ultraligera y balanceo MetaRocker favorito de médicos y enfermeros.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-cld-ml-mco1946290603.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-cld-ml-mco4195579048",
@@ -7419,7 +7490,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: HOKA Bondi: el estándar mundial de 'caminar sobre nubes' en Reddit (máximo volumen de espuma para concreto y turnos de 12h).",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-cld-ml-mco4195579048.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-cld-daf-ne185shybiqwco",
@@ -7430,7 +7502,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeGroup": "COLOMBIA",
     "currency": "COP",
-    "salePrice": 257900,
+    "salePrice": 276900,
     "regularPrice": 369900,
     "discount": 20,
     "url": "https://www.dafiti.com.co/Tenis-Trail-new-balance-Fresh-Foam-410-V9-Negro-2821719.html",
@@ -7475,7 +7547,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: Skechers Max Cushioning: plataforma extra gruesa estilo HOKA con espuma ULTRA GO / HYPER BURST y geometría rocker.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-cld-ml-mco3567940254.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-cld-daf-sk072shyb499co",
@@ -7498,7 +7571,7 @@ const PRODUCTS = [
     "cleaning": "Alta",
     "waterproof": false,
     "verified": true,
-    "verifiedSizes": "Tallas en stock hoy: 41 CO, 41.5 CO",
+    "verifiedSizes": "Tallas en stock hoy: 41.5 CO",
     "fitTip": "Stock REAL verificado hoy en Dafiti Colombia: 41 CO, 41.5 CO.",
     "desc": "☁️ Confort nube / Foros: Skechers Glide-Step: entresuela geométrica hueca de compresión progresiva + Air-Cooled Memory Foam para caminar flotando.",
     "source": "Dafiti CO · En Vivo",
@@ -7531,7 +7604,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: New Balance Fresh Foam Arishi: entrada ligera a la espuma Fresh Foam, súper blanda y fresca para caminatas urbanas diarias.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-cld-ml-mco2881634326.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "ver-cld-ml-mco2881731162",
@@ -7559,7 +7633,8 @@ const PRODUCTS = [
     "desc": "☁️ Confort nube / Foros: New Balance Fresh Foam: plataforma acolchada de espuma suave de alta absorción de impacto muy valorada en foros para caminar todo el día.",
     "source": "Apify · ML Oficial",
     "image": "imagenes/ver-cld-ml-mco2881731162.jpg",
-    "dealStatus": "active"
+    "dealStatus": "soldout",
+    "statusReason": "Publicación pausada o sin stock hoy en Mercado Libre Oficial"
   },
   {
     "id": "merrell-speedarc-matis",
@@ -9595,7 +9670,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 166900,
+    "salePrice": 178900,
     "regularPrice": 299000,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-FILA-Disruptor-2-Marfil-2799476.html",
     "image": "imagenes/ver-wmn-fi067shybzwrco.jpg",
@@ -9641,7 +9716,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 578900,
+    "salePrice": 674900,
     "regularPrice": 964900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-new-balance-9060-Taupe-2833099.html",
     "image": "imagenes/ver-wmn-ne185shyb5ysco.jpg",
@@ -9664,7 +9739,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 569900,
+    "salePrice": 664900,
     "regularPrice": 949900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-new-balance-9060-Beige-2821703.html",
     "image": "imagenes/ver-wmn-ne185shybircco.jpg",
@@ -9687,7 +9762,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 599900,
+    "salePrice": 695900,
     "regularPrice": 994900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-new-balance-1906R-Nude-2833086.html",
     "image": "imagenes/ver-wmn-ne185shyb5z1co.jpg",
@@ -9722,7 +9797,7 @@ const PRODUCTS = [
     "desc": "Chunky ligero en tonos blanco/marfil que combina la tendencia dad-shoe con comodidad extrema ABZORB para caminar todo el día con looks casuales o elegantes relajados.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas mujer hoy: 5 US, 5.5 US, 6 US, 7.5 US"
+    "verifiedSizes": "Tallas mujer hoy: 5 US, 5.5 US, 7.5 US"
   },
   {
     "id": "ver-wmn-ne185shyd8qwco",
@@ -9733,7 +9808,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 396900,
+    "salePrice": 401900,
     "regularPrice": 574900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-new-balance-530-Marfil-2749143.html",
     "image": "imagenes/ver-wmn-ne185shyd8qwco.jpg",
@@ -9767,8 +9842,9 @@ const PRODUCTS = [
     "easyCleanScore": 8,
     "desc": "Nike AL8 con suela gruesa tipo gofre y proporciones chunky elegantes en blanco/beige: cero look de gimnasio, 100% moda diaria cómoda.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas mujer hoy: 35.5 CO, 36 CO, 37 CO"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas mujer hoy: 35.5 CO, 36 CO, 37 CO",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-wmn-4291",
@@ -9791,7 +9867,7 @@ const PRODUCTS = [
     "desc": "ASICS GEL-NYC en tonos beige/crema: volumen escultórico tendencia en moda europea, comodísimos con tecnología GEL para caminar horas sin verse deportivos.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas mujer hoy: 5 US, 5.5 US"
+    "verifiedSizes": "Tallas mujer hoy: 5 US"
   },
   {
     "id": "ver-wmn-ni010shyeme3co",
@@ -9802,7 +9878,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 379900,
+    "salePrice": 455900,
     "regularPrice": 569900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-NIKE-AL8-Blanco-2677024.html",
     "image": "imagenes/ver-wmn-ni010shyeme3co.jpg",
@@ -9825,7 +9901,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 209900,
+    "salePrice": 188900,
     "regularPrice": 269900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Outdoor-SKECHERS-DLites-Hiker--Beige-2917918.html",
     "image": "imagenes/ver-wmn-sk072shy5gipco.jpg",
@@ -9848,7 +9924,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 514900,
+    "salePrice": 520900,
     "regularPrice": 744900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-new-balance-530-Blanco-2784846.html",
     "image": "imagenes/ver-wmn-ne185shycb31co.jpg",
@@ -9883,7 +9959,7 @@ const PRODUCTS = [
     "desc": "Diseño chunky de moda en cuero tono beige/blanco con suela voluminosa arquitectónica pensada específicamente para vestir con prendas urbanas y no deportivas.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas mujer hoy: 36 CO, 37 CO, 38 CO, 5 US"
+    "verifiedSizes": "Tallas mujer hoy: 36 CO, 38 CO, 5 US"
   },
   {
     "id": "ver-wmn-ca033shya5iqco",
@@ -9917,7 +9993,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 423900,
+    "salePrice": 396900,
     "regularPrice": 529900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-new-balance-530-Beige-2882666.html",
     "image": "imagenes/ver-wmn-ne185shya3pxco.jpg",
@@ -9940,7 +10016,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 531900,
+    "salePrice": 464900,
     "regularPrice": 664900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-new-balance-530-Beige-2863914.html",
     "image": "imagenes/ver-wmn-ne185shyam2tco.jpg",
@@ -9963,7 +10039,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 304900,
+    "salePrice": 289900,
     "regularPrice": 479900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-Reebok-Club-C-Extra-Marfil-2644326.html",
     "image": "imagenes/ver-wmn-re059shyfbmhco.jpg",
@@ -9986,7 +10062,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 443900,
+    "salePrice": 419900,
     "regularPrice": 599900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-new-balance-530-Blanco-2798802.html",
     "image": "imagenes/ver-wmn-ne185shyc0fhco.jpg",
@@ -10044,7 +10120,7 @@ const PRODUCTS = [
     "desc": "Chunky ligero en tonos blanco/marfil que combina la tendencia dad-shoe con comodidad extrema ABZORB para caminar todo el día con looks casuales o elegantes relajados.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas mujer hoy: 5 US, 6 US, 6.5 US, 7 US, 7.5 US"
+    "verifiedSizes": "Tallas mujer hoy: 5 US, 6 US, 6.5 US, 7 US"
   },
   {
     "id": "ver-wmn-ne185shyarobco",
@@ -10124,7 +10200,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 291900,
+    "salePrice": 289900,
     "regularPrice": 429900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-Reebok-Club-C-Extra-Beige-2761812.html",
     "image": "imagenes/ver-wmn-re059shycsyzco.jpg",
@@ -10193,7 +10269,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 483900,
+    "salePrice": 422900,
     "regularPrice": 604900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-new-balance-530-Blanco-2863913.html",
     "image": "imagenes/ver-wmn-ne185shyam2uco.jpg",
@@ -10205,7 +10281,7 @@ const PRODUCTS = [
     "desc": "Chunky ligero en tonos blanco/marfil que combina la tendencia dad-shoe con comodidad extrema ABZORB para caminar todo el día con looks casuales o elegantes relajados.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas mujer hoy: 35 CO, 35.5 CO, 36 CO, 36.5 CO, 38 CO"
+    "verifiedSizes": "Tallas mujer hoy: 35 CO, 35.5 CO, 36 CO, 36.5 CO"
   },
   {
     "id": "ver-wmn-ne185shyam2qco",
@@ -10216,7 +10292,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 479900,
+    "salePrice": 389900,
     "regularPrice": 599900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-new-balance-530-Blanco-2863917.html",
     "image": "imagenes/ver-wmn-ne185shyam2qco.jpg",
@@ -10285,7 +10361,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 163900,
+    "salePrice": 165900,
     "regularPrice": 269900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-SKECHERS-Uno-CTL-Blanco-2891729.html",
     "image": "imagenes/ver-wmn-sk072shya0q2co.jpg",
@@ -10297,7 +10373,7 @@ const PRODUCTS = [
     "desc": "Silueta chunky ultra cómoda con plantilla Air-Cooled Memory Foam de Skechers en tonos claros: altura, volumen y suavidad para todo el día.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas mujer hoy: 35 CO, 37 CO, 38 CO"
+    "verifiedSizes": "Tallas mujer hoy: 37 CO"
   },
   {
     "id": "ver-wmn-sk072shybbrdco",
@@ -10308,7 +10384,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 287900,
+    "salePrice": 294900,
     "regularPrice": 379900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Outdoor-SKECHERS-DLites-Beige-2830774.html",
     "image": "imagenes/ver-wmn-sk072shybbrdco.jpg",
@@ -10320,7 +10396,7 @@ const PRODUCTS = [
     "desc": "Silueta chunky ultra cómoda con plantilla Air-Cooled Memory Foam de Skechers en tonos claros: altura, volumen y suavidad para todo el día.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas mujer hoy: 37.5 CO, 38 CO"
+    "verifiedSizes": "Tallas mujer hoy: 38 CO"
   },
   {
     "id": "ver-wmn-re059shydcr6co",
@@ -10434,8 +10510,9 @@ const PRODUCTS = [
     "easyCleanScore": 8,
     "desc": "Silueta lifestyle en capas de cuero blanco/marfil con plataforma sutil y acabado limpio que combina perfecto con ropa casual o smart-casual.",
     "verified": true,
-    "dealStatus": "active",
-    "verifiedSizes": "Tallas mujer hoy: 37 CO, 37.5 CO"
+    "dealStatus": "soldout",
+    "verifiedSizes": "Tallas mujer hoy: 37 CO, 37.5 CO",
+    "statusReason": "Enlace retirado o agotado hoy en Dafiti"
   },
   {
     "id": "ver-wmn-ne185shyctorco",
@@ -10458,7 +10535,7 @@ const PRODUCTS = [
     "desc": "Silueta chunky escultórica estilo Balenciaga Triple S: mediasuela voluminosa de doble densidad ABZORB + SBS, ultra cómoda y perfecta para elevar jeans, pantalones sastre o looks casuales en tono neutro.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas mujer hoy: 5 US, 7 US, 7.5 US"
+    "verifiedSizes": "Tallas mujer hoy: 5 US, 7 US"
   },
   {
     "id": "ver-wmn-sk072shyb4aoco",
@@ -10492,7 +10569,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 282900,
+    "salePrice": 259900,
     "regularPrice": 519900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-NIKE-Gamma-Force-Blanco-2625676.html",
     "image": "imagenes/ver-wmn-ni010shyfq0jco.jpg",
@@ -10515,7 +10592,7 @@ const PRODUCTS = [
     "store": "Dafiti Colombia",
     "storeName": "Dafiti Colombia",
     "currency": "COP",
-    "salePrice": 217900,
+    "salePrice": 227900,
     "regularPrice": 379900,
     "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-PUMA-Carina-30-Blanco-2677302.html",
     "image": "imagenes/ver-wmn-pu078shyem2hco.jpg",
@@ -10527,7 +10604,7 @@ const PRODUCTS = [
     "desc": "Tenis chunky/plataforma de moda en tono neutro (blanco), cómodos y pensados para combinar con prendas no deportivas.",
     "verified": true,
     "dealStatus": "active",
-    "verifiedSizes": "Tallas mujer hoy: 6.5 US, 7.5 US"
+    "verifiedSizes": "Tallas mujer hoy: 7.5 US"
   }
 ];
 
