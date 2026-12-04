@@ -10859,6 +10859,857 @@ const PRODUCTS = [
     "verified": true,
     "dealStatus": "active",
     "verifiedSizes": "Tallas en stock hoy: 41 CO (10 US), 41.5 CO (10.5 US)"
+  },
+  {
+    "id": "ver-bb-amz-b0d775w51y",
+    "brand": "Reebok",
+    "name": "Reebok Club C Revenge Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 35.88,
+    "regularPrice": 35.88,
+    "url": "https://www.amazon.com/dp/B0D775W51Y",
+    "image": "imagenes/ver-bb-amz-b0d775w51y.jpg",
+    "materials": "Cuero blanco clásico + suela baja court",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "El clásico Reebok Club C Revenge de suela baja en cuero blanco limpio por menos de $126k COP con envío gratis desde Amazon.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "5 – 8 US Mujer (revisar en Amazon CO)"
+  },
+  {
+    "id": "ver-bb-amz-b0d6cklh7t",
+    "brand": "Reebok",
+    "name": "Reebok Classic AZ Legacy Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 40.26,
+    "regularPrice": 65.44,
+    "url": "https://www.amazon.com/dp/B0D6CKLH7T",
+    "image": "imagenes/ver-bb-amz-b0d6cklh7t.jpg",
+    "materials": "Nylon + gamuza clara + suela retro baja",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Retro-runner clásico súper liviano de perfil bajo (-38% OFF en Amazon Prime CO).",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "5 – 8 US Mujer (revisar en Amazon CO)"
+  },
+  {
+    "id": "ver-bb-amz-b010egknva",
+    "brand": "Keds",
+    "name": "Keds Kickstart Lace Up Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 28.7,
+    "regularPrice": 35.24,
+    "url": "https://www.amazon.com/dp/B010EGKNVA",
+    "image": "imagenes/ver-bb-amz-b010egknva.jpg",
+    "materials": "Lona blanca + plantilla suave + suela plana",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Clásico tenis blanco casual de perfil muy bajo y liviano (~$100k COP).",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "5 – 8 US Mujer (revisar en Amazon CO)"
+  },
+  {
+    "id": "ver-bb-amz-b078wklzn2",
+    "brand": "Keds",
+    "name": "Keds Double Decker Slip-On Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 40.62,
+    "regularPrice": 65.44,
+    "url": "https://www.amazon.com/dp/B078WKLZN2",
+    "image": "imagenes/ver-bb-amz-b078wklzn2.jpg",
+    "materials": "Lona blanca slip-on sin cordones + suela plana",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Tenis casual blanco sin cordones (-38% OFF) ideal para usar rápido con jeans o vestidos.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "5 – 8 US Mujer (revisar en Amazon CO)"
+  },
+  {
+    "id": "ver-bb-amz-b0g4xjll4m",
+    "brand": "Reebok",
+    "name": "Reebok Freestyle Lo Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 41.7,
+    "regularPrice": 41.7,
+    "url": "https://www.amazon.com/dp/B0G4XJLL4M",
+    "image": "imagenes/ver-bb-amz-b0g4xjll4m.jpg",
+    "materials": "Cuero suave blanco + suela baja clásica",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Clásico retro de cuero blanco ultrasuave con perfil bajo y muy cómodo.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "5 – 8 US Mujer (revisar en Amazon CO)"
+  },
+  {
+    "id": "ver-bb-amz-b08n5d8rkp",
+    "brand": "Adidas",
+    "name": "Adidas Advantage Blanco / Beige",
+    "category": "BB",
+    "gender": "women",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 42.23,
+    "regularPrice": 42.23,
+    "url": "https://www.amazon.com/dp/B08N5D8RKP",
+    "image": "imagenes/ver-bb-amz-b08n5d8rkp.jpg",
+    "materials": "Cuero sintético limpio + plantilla Cloudfoam",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Clásico Adidas blanco/beige minimalista de suela baja muy fácil de limpiar.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "5 – 8 US Mujer (revisar en Amazon CO)"
+  },
+  {
+    "id": "ver-bb-amz-b07gxtvk9y",
+    "brand": "Keds",
+    "name": "Keds Center III Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 39.2,
+    "regularPrice": 43.29,
+    "url": "https://www.amazon.com/dp/B07GXTVK9Y",
+    "image": "imagenes/ver-bb-amz-b07gxtvk9y.jpg",
+    "materials": "Lona / textil suave + suela baja flexible",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Silueta casual estilizada de Keds con soporte cómodo para caminar todo el día.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "5 – 8 US Mujer (revisar en Amazon CO)"
+  },
+  {
+    "id": "ver-bb-fal-154571428",
+    "brand": "FILA",
+    "name": "FILA Turling Blanco Mujer",
+    "category": "BB",
+    "gender": "women",
+    "store": "Falabella Colombia",
+    "storeName": "Falabella Colombia",
+    "currency": "COP",
+    "salePrice": 110000,
+    "regularPrice": 269000,
+    "url": "https://www.falabella.com.co/falabella-co/product/154571428/tenis-turling-fila-dama/154571436",
+    "image": "imagenes/ver-bb-fal-154571428.jpg",
+    "materials": "Sintético blanco fácil de limpiar + suela baja",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 9,
+    "desc": "Ganga real al -59% OFF en Falabella Colombia: tenis blanco versátil de perfil bajo/medio con amplio stock en 5.5 a 7.5 US.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 5.5 US, 6 US, 6.5 US, 7 US, 7.5 US"
+  },
+  {
+    "id": "ver-bb-fal-154459338",
+    "brand": "FILA",
+    "name": "FILA Otnimer Blanco Mujer",
+    "category": "BB",
+    "gender": "women",
+    "store": "Falabella Colombia",
+    "storeName": "Falabella Colombia",
+    "currency": "COP",
+    "salePrice": 116000,
+    "regularPrice": 269000,
+    "url": "https://www.falabella.com.co/falabella-co/product/154459338/tenis-otnimer-fila-dama/154459342",
+    "image": "imagenes/ver-bb-fal-154459338.jpg",
+    "materials": "Sintético blanco fácil de limpiar + suela baja",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 9,
+    "desc": "Ganga al -57% OFF en Falabella Colombia: diseño blanco limpio para diario por $116.000 COP.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 5.5 US, 6.5 US, 7 US, 7.5 US"
+  },
+  {
+    "id": "ver-bb-fal-149818707",
+    "brand": "Reebok",
+    "name": "Reebok Court Advance Vulc Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Falabella Colombia",
+    "storeName": "Falabella Colombia",
+    "currency": "COP",
+    "salePrice": 140720,
+    "regularPrice": 175900,
+    "url": "https://www.falabella.com.co/falabella-co/product/149818707/tenis-reebok-mujer-court-advance-vulc-doble-color-blanco/149818729",
+    "image": "imagenes/ver-bb-fal-149818707.jpg",
+    "materials": "Sintético blanco fácil de limpiar + suela baja",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 9,
+    "desc": "Reebok clásico de suela baja vulcanizada en blanco con detalle limpio en Falabella.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 7 US, 7.5 US, 8 US"
+  },
+  {
+    "id": "ver-bb-fal-157561563",
+    "brand": "FILA",
+    "name": "FILA WS Bilbao Blanco Mujer",
+    "category": "BB",
+    "gender": "women",
+    "store": "Falabella Colombia",
+    "storeName": "Falabella Colombia",
+    "currency": "COP",
+    "salePrice": 149990,
+    "regularPrice": 189990,
+    "url": "https://www.falabella.com.co/falabella-co/product/157561563/tenis-fila-wsbilbao-de-mujer-blanco/157561575",
+    "image": "imagenes/ver-bb-fal-157561563.jpg",
+    "materials": "Sintético blanco fácil de limpiar + suela baja",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 9,
+    "desc": "Clásico blanco casual de perfil bajo de FILA con todas las tallas disponibles hoy en Falabella.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 5 US, 5.5 US, 6 US, 6.5 US, 7 US, 7.5 US"
+  },
+  {
+    "id": "ver-bb-fal-883135464",
+    "brand": "Sybilla",
+    "name": "Sybilla Moda Bombehan Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Falabella Colombia",
+    "storeName": "Falabella Colombia",
+    "currency": "COP",
+    "salePrice": 79990,
+    "regularPrice": 99990,
+    "url": "https://www.falabella.com.co/falabella-co/product/883135464/Tenis-Sybilla-para-Mujer-Moda-Bombehan-/883135465",
+    "image": "imagenes/ver-bb-fal-883135464.jpg",
+    "materials": "Sintético blanco fácil de limpiar + suela baja",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 9,
+    "desc": "Básico casual blanco súper económico ($69.990 pagando con tarjeta CMR Falabella) en todas las tallas 35 a 38 CO.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 35 CO, 36 CO, 37 CO, 38 CO"
+  },
+  {
+    "id": "ver-bb-fal-883302144",
+    "brand": "Mossimo",
+    "name": "Mossimo Itaninaw 2 Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Falabella Colombia",
+    "storeName": "Falabella Colombia",
+    "currency": "COP",
+    "salePrice": 104990,
+    "regularPrice": 149990,
+    "url": "https://www.falabella.com.co/falabella-co/product/883302144/Tenis-Mossimo-Mujer-Moda-Itaninaw-2-/883302147",
+    "image": "imagenes/ver-bb-fal-883302144.jpg",
+    "materials": "Sintético blanco fácil de limpiar + suela baja",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 9,
+    "desc": "Tenis casual blanco minimalista de perfil bajo (-30% OFF en Falabella) disponible de 35 a 38 CO.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 35 CO, 36 CO, 37 CO, 38 CO"
+  },
+  {
+    "id": "ver-bb-daf-na046shyb56gco",
+    "brand": "Nautica",
+    "name": "Tenis Mujer Lifestyle NAUTICA Tango Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 128900,
+    "regularPrice": 289900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-NAUTICA-Tango-Blanco-2834191.html",
+    "image": "imagenes/ver-bb-daf-na046shyb56gco.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-56% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 35 CO, 36 CO, 36.5 CO, 37.5 CO, 38 CO"
+  },
+  {
+    "id": "ver-bb-daf-na046shycm4aco",
+    "brand": "Nautica",
+    "name": "Tenis Mujer Lifestyle NAUTICA Milagros Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 129900,
+    "regularPrice": 279900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-NAUTICA-Milagros-Blanco-2770549.html",
+    "image": "imagenes/ver-bb-daf-na046shycm4aco.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-54% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 37 CO, 37.5 CO, 38 CO, 5 US"
+  },
+  {
+    "id": "ver-bb-daf-na046shyb560co",
+    "brand": "Nautica",
+    "name": "Tenis Mujer Casual Nautica Covent Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 135900,
+    "regularPrice": 289900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Casual-Nautica-Covent-Blanco-2834207.html",
+    "image": "imagenes/ver-bb-daf-na046shyb560co.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-53% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 37.5 CO"
+  },
+  {
+    "id": "ver-bb-daf-na046shybufeco",
+    "brand": "Nautica",
+    "name": "Tenis Mujer Lifestyle NAUTICA Sailsneak Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 140900,
+    "regularPrice": 299900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-NAUTICA-Sailsneak-Blanco-2806581.html",
+    "image": "imagenes/ver-bb-daf-na046shybufeco.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-53% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 36 CO, 38 CO"
+  },
+  {
+    "id": "ver-bb-daf-fi067shybzx1co",
+    "brand": "FILA",
+    "name": "Tenis Mujer Lifestyle FILA WS Aspac Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 129900,
+    "regularPrice": 269000,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-FILA-WS-Aspac-Blanco-2799462.html",
+    "image": "imagenes/ver-bb-daf-fi067shybzx1co.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-52% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 36.5 CO"
+  },
+  {
+    "id": "ver-bb-daf-fi067shycegvco",
+    "brand": "FILA",
+    "name": "Tenis Mujer Lifestyle FILA Lone Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 125900,
+    "regularPrice": 249900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-FILA-Lone-Blanco-2780608.html",
+    "image": "imagenes/ver-bb-daf-fi067shycegvco.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-50% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 36 CO"
+  },
+  {
+    "id": "ver-bb-daf-ad858shy5kyzco",
+    "brand": "Adidas",
+    "name": "Tenis Blanco Adidas De Running Duramo RC2 Rosa",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 139975,
+    "regularPrice": 279950,
+    "url": "https://www.dafiti.com.co/Tenis-Blanco-Adidas-De-Running-Duramo-RC2-Rosa-2912148.html",
+    "image": "imagenes/ver-bb-daf-ad858shy5kyzco.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Adidas blanco al -50% OFF en Dafiti Colombia con stock completo de 35 a 38 CO.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 35 CO, 35.5 CO, 36 CO, 36.5 CO, 37 CO, 37.5 CO, 38 CO"
+  },
+  {
+    "id": "ver-bb-daf-na046shya5f9co",
+    "brand": "Nautica",
+    "name": "Tenis Mujer Lifestyle NAUTICA Marisol Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 144900,
+    "regularPrice": 289900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-NAUTICA-Marisol-Blanco-2880466.html",
+    "image": "imagenes/ver-bb-daf-na046shya5f9co.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-50% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 35 CO, 36 CO, 36.5 CO, 37 CO, 37.5 CO, 38 CO"
+  },
+  {
+    "id": "ver-bb-daf-na046shya5ezco",
+    "brand": "Nautica",
+    "name": "Tenis Mujer Lifestyle NAUTICA Selena Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 144900,
+    "regularPrice": 289900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-NAUTICA-Selena-Blanco-2880468.html",
+    "image": "imagenes/ver-bb-daf-na046shya5ezco.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-50% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 35 CO, 37.5 CO"
+  },
+  {
+    "id": "ver-bb-daf-na046shya5f8co",
+    "brand": "Nautica",
+    "name": "Tenis Mujer Lifestyle NAUTICA Corey Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 149900,
+    "regularPrice": 299900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-NAUTICA-Corey-Blanco-2880465.html",
+    "image": "imagenes/ver-bb-daf-na046shya5f8co.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-50% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 35 CO"
+  },
+  {
+    "id": "ver-bb-daf-na046shybufjco",
+    "brand": "Nautica",
+    "name": "Tenis Mujer Casual NAUTICA Covent Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 149900,
+    "regularPrice": 299900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Casual-NAUTICA-Covent-Blanco-2806576.html",
+    "image": "imagenes/ver-bb-daf-na046shybufjco.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-50% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 37.5 CO"
+  },
+  {
+    "id": "ver-bb-daf-na046shyajuqco",
+    "brand": "Nautica",
+    "name": "Tenis Mujer Lifestyle NAUTICA Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 149900,
+    "regularPrice": 289900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-NAUTICA-Blanco-2866941.html",
+    "image": "imagenes/ver-bb-daf-na046shyajuqco.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-48% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 36 CO"
+  },
+  {
+    "id": "ver-bb-daf-fi067shybzx6co",
+    "brand": "FILA",
+    "name": "Tenis Mujer Lifestyle FILA Neto Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 117900,
+    "regularPrice": 219000,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-FILA-Neto-Blanco-2799463.html",
+    "image": "imagenes/ver-bb-daf-fi067shybzx6co.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-46% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 36 CO, 36.5 CO, 37 CO, 37.5 CO, 38 CO"
+  },
+  {
+    "id": "ver-bb-daf-na046shya9b8co",
+    "brand": "Nautica",
+    "name": "Tenis Mujer Lifestyle NAUTICA Navella Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 149900,
+    "regularPrice": 279900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-NAUTICA-Navella-Blanco-2890977.html",
+    "image": "imagenes/ver-bb-daf-na046shya9b8co.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-46% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 35 CO, 36 CO, 36.5 CO, 37 CO, 37.5 CO, 38 CO"
+  },
+  {
+    "id": "ver-bb-daf-fi067shyceh6co",
+    "brand": "FILA",
+    "name": "Tenis Mujer Running FILA Diza Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 136900,
+    "regularPrice": 249900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Running-FILA-Diza-Blanco-2780599.html",
+    "image": "imagenes/ver-bb-daf-fi067shyceh6co.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-45% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 36 CO, 36.5 CO"
+  },
+  {
+    "id": "ver-bb-daf-fi067shyd85aco",
+    "brand": "FILA",
+    "name": "Tenis Mujer Running FILA Corv Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 141900,
+    "regularPrice": 259000,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Running-FILA-Corv-Blanco-2749777.html",
+    "image": "imagenes/ver-bb-daf-fi067shyd85aco.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-45% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 36 CO, 36.5 CO, 37 CO, 37.5 CO"
+  },
+  {
+    "id": "ver-bb-daf-fi067shydapcco",
+    "brand": "FILA",
+    "name": "Tenis Mujer Running FILA Repro Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 146900,
+    "regularPrice": 269000,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Running-FILA-Repro-Blanco-2738831.html",
+    "image": "imagenes/ver-bb-daf-fi067shydapcco.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-45% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 36 CO, 36.5 CO, 37 CO"
+  },
+  {
+    "id": "ver-bb-daf-fi067shycknaco",
+    "brand": "FILA",
+    "name": "Tenis Mujer Running FILA Mavs Marfil",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 146900,
+    "regularPrice": 269000,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Running-FILA-Mavs-Marfil-2772601.html",
+    "image": "imagenes/ver-bb-daf-fi067shycknaco.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-45% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 36 CO, 36.5 CO"
+  },
+  {
+    "id": "ver-bb-daf-fi067shyflzwco",
+    "brand": "FILA",
+    "name": "Tenis Mujer Lifestyle FILA Burter Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 139900,
+    "regularPrice": 249000,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-FILA-Burter-Blanco-2630883.html",
+    "image": "imagenes/ver-bb-daf-fi067shyflzwco.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-44% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 35.5 CO, 36 CO, 36.5 CO"
+  },
+  {
+    "id": "ver-bb-daf-fi067sh82nvtco",
+    "brand": "FILA",
+    "name": "Tenis Mujer Lifestyle FILA Bold Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 130900,
+    "regularPrice": 229900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-FILA-Bold-Blanco-1134217.html",
+    "image": "imagenes/ver-bb-daf-fi067sh82nvtco.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-43% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 36.5 CO"
+  },
+  {
+    "id": "ver-bb-daf-fi067sh81nvuco",
+    "brand": "FILA",
+    "name": "Tenis Mujer Lifestyle FILA Ws Bold Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 130900,
+    "regularPrice": 229900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-FILA-Ws-Bold-Blanco-1134218.html",
+    "image": "imagenes/ver-bb-daf-fi067sh81nvuco.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Ganga verificada hoy (-43% OFF) por debajo de $150.000 COP en Dafiti Colombia.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 35 CO, 35.5 CO, 36 CO, 36.5 CO, 37 CO"
+  },
+  {
+    "id": "ver-bb-daf-sk072shya0q5co",
+    "brand": "Skechers",
+    "name": "Tenis Mujer Lifestyle SKECHERS Arch Fit Arcade Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 144900,
+    "regularPrice": 229900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-SKECHERS-Arch-Fit-Arcade-Blanco-2891726.html",
+    "image": "imagenes/ver-bb-daf-sk072shya0q5co.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "Skechers casual blanco de suela baja con plantilla Arch Fit certificada por podólogos: comodísimo y a precio ganga.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 37 CO"
+  },
+  {
+    "id": "ver-bb-daf-re059shycbqgco",
+    "brand": "Reebok",
+    "name": "Tenis Mujer Lifestyle Reebok Court Advance Vulc Marfil",
+    "category": "BB",
+    "gender": "women",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 138900,
+    "regularPrice": 189900,
+    "url": "https://www.dafiti.com.co/Tenis-Mujer-Lifestyle-Reebok-Court-Advance-Vulc-Marfil-2784151.html",
+    "image": "imagenes/ver-bb-daf-re059shycbqgco.jpg",
+    "materials": "Sintético / Textil blanco + suela baja-media",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Reebok clásico de suela baja vulcanizada en tono marfil limpio y combinable.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Tallas mujer hoy: 37.5 CO"
+  },
+  {
+    "id": "ver-bb-ml-mco1604748377",
+    "brand": "Adidas",
+    "name": "Adidas Response Runner Blanco",
+    "category": "BB",
+    "gender": "women",
+    "store": "Mercado Libre CO (Oficial)",
+    "storeName": "Mercado Libre CO (Oficial)",
+    "currency": "COP",
+    "salePrice": 153965,
+    "regularPrice": 219950,
+    "url": "https://articulo.mercadolibre.com.co/MCO-1604748377-tenis-adidas-running-response-runner-unisex-blanco-jq2540-_JM?searchVariation=183973273712",
+    "image": "imagenes/ver-bb-ml-mco1604748377.jpg",
+    "materials": "Malla blanca transpirable + mediasuela EVA",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 8,
+    "easyCleanScore": 7,
+    "desc": "Tienda Oficial Adidas en Mercado Libre (-30% OFF): tenis blanco liviano por ~$153k COP con envío gratis.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Ver tallas mujer en Tienda Oficial ML"
   }
 ];
 
@@ -10872,7 +11723,7 @@ const STORAGE_KEYS = {
 };
 
 let state = {
-  category: 'ALL', // 'ALL' (Hombre) | 'A' | 'B' | 'C' | 'W' (Mujer 35-38 CO) | 'EXPIRED'
+  category: 'ALL', // 'ALL' (Hombre) | 'A' | 'B' | 'C' | 'R' (Rehab) | 'W' (Mujer Chunky) | 'BB' (Blancos Bajitos <$150k) | 'EXPIRED'
   vibe: 'all',
   quickBrand: 'ALL',
   search: '',
@@ -10882,7 +11733,7 @@ let state = {
     'ASICS', 'Adidas', 'Adidas Originals', 'Adidas Performance', 'Reebok', 'Nike',
     'New Balance', 'Vans', 'Skechers', 'Under Armour', 'Nautica', 'Merrell',
     'HOKA', 'Columbia', 'Altra', 'Brooks', 'Mizuno', 'PUMA', 'Saucony', 'Salomon',
-    'FILA', 'Calvin Klein', 'Xero Shoes', 'WHITIN'
+    'FILA', 'Calvin Klein', 'Xero Shoes', 'WHITIN', 'Keds', 'Sybilla', 'Mossimo'
   ]),
   onlyWaterproof: false,
   onlyFreeShipping: false,
@@ -10891,7 +11742,7 @@ let state = {
   sortBy: 'discount-desc',
   viewMode: 'catalog',
   compactGrid: false,
-  trm: Number(localStorage.getItem(STORAGE_KEYS.TRM)) || 3592,
+  trm: Number(localStorage.getItem(STORAGE_KEYS.TRM)) || 3496,
   liked: new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.LIKED) || '[]')),
   discarded: new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.DISCARDED) || '[]')),
   compareList: [],
@@ -10910,7 +11761,11 @@ function isExpiredDeal(p) {
 }
 
 function isWomenDeal(p) {
-  return p.category === 'W' || p.gender === 'women';
+  return p.category === 'W';
+}
+
+function isBlancosBajitosDeal(p) {
+  return p.category === 'BB';
 }
 
 function isRehabOnlyDeal(p) {
@@ -10954,6 +11809,7 @@ function getCategoryMeta(cat) {
     case 'B': return { label: 'Fácil Limpieza' };
     case 'C': return { label: 'Máximo Confort' };
     case 'W': return { label: 'Mujer · Chunky' };
+    case 'BB': return { label: 'Blancos Bajitos' };
     case 'R': return { label: 'Tobillo · Rehab' };
     default: return { label: 'Calzado' };
   }
@@ -11082,6 +11938,7 @@ function getProductSearchIndex(p) {
     p.category === 'B' ? 'facil limpieza cuero casual' : '',
     p.category === 'C' ? 'maximo confort nube podologo' : '',
     p.category === 'W' ? 'mujer chunky plataforma balenciaga triple s beige blanco marfil' : '',
+    p.category === 'BB' ? 'blancos bajitos mujer barato economico 150k suela baja casual' : '',
     p.ankleRehab || p.category === 'R' ? 'tobillo esguince rehab estabilidad propiocepcion barefoot zero drop puntera ancha' : ''
   ].join(' ');
   const normalized = normalizeSearchText(rawFields);
@@ -11165,14 +12022,16 @@ function renderBrandQuickDock() {
       if (!isExpiredDeal(p)) return false;
     } else if (state.category === 'W') {
       if (!isWomenDeal(p) || isExpiredDeal(p)) return false;
+    } else if (state.category === 'BB') {
+      if (!isBlancosBajitosDeal(p) || isExpiredDeal(p)) return false;
     } else if (state.category === 'R') {
       if (!isRehabEligible(p) || isExpiredDeal(p)) return false;
     } else {
-      if (isExpiredDeal(p) || isWomenDeal(p) || isRehabOnlyDeal(p)) return false;
+      if (isExpiredDeal(p) || isWomenDeal(p) || isBlancosBajitosDeal(p) || isRehabOnlyDeal(p)) return false;
       if (state.onlyVerified && !p.verified) return false;
       if (state.category !== 'ALL' && p.category !== state.category) return false;
     }
-    if (state.category !== 'W' && state.category !== 'R' && !matchesVibe(p, state.vibe)) return false;
+    if (state.category !== 'W' && state.category !== 'BB' && state.category !== 'R' && !matchesVibe(p, state.vibe)) return false;
     return true;
   });
 
@@ -11227,16 +12086,18 @@ function filterProducts(ignoreCatAndBrand = false) {
         if (!isExpiredDeal(p)) return false;
       } else if (state.category === 'W') {
         if (!isWomenDeal(p) || isExpiredDeal(p)) return false;
+      } else if (state.category === 'BB') {
+        if (!isBlancosBajitosDeal(p) || isExpiredDeal(p)) return false;
       } else if (state.category === 'R') {
         if (!isRehabEligible(p) || isExpiredDeal(p)) return false;
       } else {
-        if (isExpiredDeal(p) || isWomenDeal(p) || isRehabOnlyDeal(p)) return false;
+        if (isExpiredDeal(p) || isWomenDeal(p) || isBlancosBajitosDeal(p) || isRehabOnlyDeal(p)) return false;
         if (state.onlyVerified && !p.verified) return false;
         if (!ignoreCatAndBrand && state.category !== 'ALL' && p.category !== state.category) return false;
       }
     }
 
-    if (!ignoreCatAndBrand && state.category !== 'W' && state.category !== 'R' && !matchesVibe(p, state.vibe)) return false;
+    if (!ignoreCatAndBrand && state.category !== 'W' && state.category !== 'BB' && state.category !== 'R' && !matchesVibe(p, state.vibe)) return false;
     if (!ignoreCatAndBrand && state.quickBrand !== 'ALL' && p.brand !== state.quickBrand) return false;
 
     if (state.search.trim() !== '') {
@@ -11267,8 +12128,9 @@ function filterProducts(ignoreCatAndBrand = false) {
 }
 
 function updateCountsAndStats() {
-  const activeMen = PRODUCTS.filter(p => !state.discarded.has(p.id) && !isExpiredDeal(p) && !isWomenDeal(p) && !isRehabOnlyDeal(p) && (!state.onlyVerified || p.verified));
+  const activeMen = PRODUCTS.filter(p => !state.discarded.has(p.id) && !isExpiredDeal(p) && !isWomenDeal(p) && !isBlancosBajitosDeal(p) && !isRehabOnlyDeal(p) && (!state.onlyVerified || p.verified));
   const activeWomen = PRODUCTS.filter(p => !state.discarded.has(p.id) && !isExpiredDeal(p) && isWomenDeal(p));
+  const activeBB = PRODUCTS.filter(p => !state.discarded.has(p.id) && !isExpiredDeal(p) && isBlancosBajitosDeal(p));
   const activeRehab = PRODUCTS.filter(p => !state.discarded.has(p.id) && !isExpiredDeal(p) && isRehabEligible(p));
   const expiredCatalog = PRODUCTS.filter(p => !state.discarded.has(p.id) && isExpiredDeal(p));
 
@@ -11278,6 +12140,7 @@ function updateCountsAndStats() {
   const countC = document.getElementById('countC');
   const countR = document.getElementById('countR');
   const countW = document.getElementById('countW');
+  const countBB = document.getElementById('countBB');
   const countExpired = document.getElementById('countExpired');
 
   if (countAll) countAll.textContent = activeMen.length;
@@ -11286,15 +12149,18 @@ function updateCountsAndStats() {
   if (countC) countC.textContent = activeMen.filter(p => p.category === 'C').length;
   if (countR) countR.textContent = activeRehab.length;
   if (countW) countW.textContent = activeWomen.length;
+  if (countBB) countBB.textContent = activeBB.length;
   if (countExpired) countExpired.textContent = expiredCatalog.length;
 
   const sizeMeta = document.getElementById('brandSizeMeta');
   if (sizeMeta) {
     sizeMeta.textContent = state.category === 'W'
       ? 'MUJER · TALLAS 35–38 CO (5–7.5 US)'
-      : (state.category === 'R'
-        ? 'REHAB TOBILLO · ZERO-DROP & ESTABILIDAD'
-        : 'CO · TALLAS 41–44 (10–11 US)');
+      : (state.category === 'BB'
+        ? 'MUJER · BLANCOS BAJITOS (<$150K COP)'
+        : (state.category === 'R'
+          ? 'REHAB TOBILLO · ZERO-DROP & ESTABILIDAD'
+          : 'CO · TALLAS 41–44 (10–11 US)'));
   }
 
   const likedBadge = document.getElementById('likedCountBadge');
@@ -11309,7 +12175,7 @@ function updateCountsAndStats() {
   if (state.onlyFreeShipping) filterCount++;
   if (state.onlyBigDiscount) filterCount++;
   if (state.stores.size < 7) filterCount++;
-  if (state.brands.size < 24) filterCount++;
+  if (state.brands.size < 27) filterCount++;
 
   const badge = document.getElementById('activeFiltersBadge');
   if (badge) {
@@ -11331,12 +12197,13 @@ function renderProducts() {
   const countText = document.getElementById('resultsCountText');
   const expiredBanner = document.getElementById('expiredBanner');
   const womenBanner = document.getElementById('womenBanner');
+  const blancosBanner = document.getElementById('blancosBanner');
   const rehabBanner = document.getElementById('rehabBanner');
   let filtered = filterProducts(false);
   let broadenedFromCat = false;
 
   // Si hay texto en el buscador y en la pestaña/marca actual dio 0 resultados, amplía automáticamente a todo el catálogo activo (hombre) para no dejar al usuario en 0 pares
-  if (filtered.length === 0 && state.search.trim() !== '' && state.viewMode === 'catalog' && state.category !== 'W' && state.category !== 'R' && state.category !== 'EXPIRED') {
+  if (filtered.length === 0 && state.search.trim() !== '' && state.viewMode === 'catalog' && state.category !== 'W' && state.category !== 'BB' && state.category !== 'R' && state.category !== 'EXPIRED') {
     const broad = filterProducts(true);
     if (broad.length > 0) {
       filtered = broad;
@@ -11344,8 +12211,8 @@ function renderProducts() {
     }
   }
 
-  // En la pestaña Tobillo · Rehab ordenar por defecto por menor precio si está el orden default para ver primero los <$300k
-  if (state.category === 'R' && state.sortBy === 'discount-desc') {
+  // En Tobillo · Rehab y Blancos Bajitos ordenar por defecto por menor precio para mostrar primero las mejores gangas
+  if ((state.category === 'R' || state.category === 'BB') && state.sortBy === 'discount-desc') {
     filtered.sort((a, b) => getPriceCop(a) - getPriceCop(b));
   }
 
@@ -11356,6 +12223,9 @@ function renderProducts() {
   }
   if (womenBanner) {
     womenBanner.style.display = (state.viewMode === 'catalog' && state.category === 'W') ? 'block' : 'none';
+  }
+  if (blancosBanner) {
+    blancosBanner.style.display = (state.viewMode === 'catalog' && state.category === 'BB') ? 'block' : 'none';
   }
   if (rehabBanner) {
     rehabBanner.style.display = (state.viewMode === 'catalog' && state.category === 'R') ? 'block' : 'none';
@@ -11369,6 +12239,8 @@ function renderProducts() {
     countText.textContent = `${filtered.length} agotados / sin dto.`;
   } else if (state.category === 'W') {
     countText.textContent = `${filtered.length} pares mujer`;
+  } else if (state.category === 'BB') {
+    countText.textContent = `${filtered.length} pares blancos bajitos`;
   } else if (state.category === 'R') {
     countText.textContent = `${filtered.length} pares rehab tobillo`;
   } else if (broadenedFromCat) {
@@ -11419,7 +12291,7 @@ function renderProducts() {
 
     const rawSizes = p.verifiedSizes
       ? p.verifiedSizes.replace('Tallas en stock hoy:', '').replace('Tallas mujer hoy:', '').replace('Tallas:', '').trim()
-      : (isWomenDeal(p) ? '35–38 CO' : '41–44 CO');
+      : ((isWomenDeal(p) || isBlancosBajitosDeal(p)) ? '35–38 CO' : '41–44 CO');
 
     let topBadge = `<span></span>`;
     if (p.dealStatus === 'soldout') {
@@ -11729,7 +12601,7 @@ function buildExportText() {
   likedProducts.forEach((p, i) => {
     const cop = formatCop(getPriceCop(p));
     const pct = getDiscountPercent(p);
-    lines.push(`${i + 1}. [${p.brand}${isWomenDeal(p) ? ' · MUJER' : ''}] ${cleanProductTitle(p)}`);
+    lines.push(`${i + 1}. [${p.brand}${(isWomenDeal(p) || isBlancosBajitosDeal(p)) ? ' · MUJER' : ''}] ${cleanProductTitle(p)}`);
     lines.push(`   Precio: ${cop} COP (-${pct}%) | Tienda: ${p.storeName}`);
     lines.push(`   Tallas: ${p.verifiedSizes || 'Ver en tienda'}`);
     lines.push(`   Link: ${p.url}`);
@@ -11750,7 +12622,7 @@ function openExportModal() {
     body.innerHTML = likedProducts.map(p => `
       <div class="saved-item-row">
         <div>
-          <strong style="font-size:0.88rem;">${p.brand}${isWomenDeal(p) ? ' · Mujer' : ''} — ${cleanProductTitle(p)}</strong>
+          <strong style="font-size:0.88rem;">${p.brand}${(isWomenDeal(p) || isBlancosBajitosDeal(p)) ? ' · Mujer' : ''} — ${cleanProductTitle(p)}</strong>
           <div style="font-size:0.76rem;color:var(--ink-muted)">
             ${formatCop(getPriceCop(p))} COP (-${getDiscountPercent(p)}%) · ${p.storeName}
           </div>
@@ -11793,7 +12665,7 @@ function initEvents() {
       chip.classList.add('active');
       state.vibe = chip.dataset.vibe;
       state.viewMode = 'catalog';
-      if (state.category === 'EXPIRED' || state.category === 'W') {
+      if (state.category === 'EXPIRED' || state.category === 'W' || state.category === 'BB') {
         state.category = 'ALL';
         document.querySelectorAll('#categoryTabs .nav-tab').forEach(t => t.classList.toggle('active', t.dataset.cat === 'ALL'));
       }

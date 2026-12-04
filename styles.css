@@ -116,8 +116,15 @@ body {
 .archive-nav {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 20px;
   height: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  min-width: 0;
+}
+
+.archive-nav::-webkit-scrollbar {
+  display: none;
 }
 
 .nav-tab {
@@ -130,8 +137,10 @@ body {
   background: none;
   color: var(--ink-muted);
   font-family: var(--font-sans);
-  font-size: 0.86rem;
+  font-size: 0.84rem;
   font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
   cursor: pointer;
   transition: color 0.18s ease;
 }
@@ -178,6 +187,19 @@ body {
 
 .nav-tab-women.active::after {
   background: #4A3728;
+}
+
+.nav-tab-blancos {
+  color: #3D4F5F;
+  font-weight: 600;
+}
+
+.nav-tab-blancos.active {
+  color: #1D2B36;
+}
+
+.nav-tab-blancos.active::after {
+  background: #1D2B36;
 }
 
 .nav-tab-rehab {
@@ -255,6 +277,38 @@ body {
   font-family: var(--font-mono);
   font-size: 0.78rem;
   background: rgba(255, 255, 255, 0.75);
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.blancos-banner {
+  margin-bottom: 22px;
+  padding: 15px 20px;
+  border-radius: 10px;
+  background: #EEF1F4;
+  border: 1px solid #D3DBE3;
+}
+
+.blancos-banner-kicker {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #35495A;
+  margin-bottom: 4px;
+}
+
+.blancos-banner p {
+  font-size: 0.84rem;
+  color: var(--ink-dark);
+  line-height: 1.48;
+}
+
+.blancos-banner code {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  background: rgba(255, 255, 255, 0.85);
   padding: 1px 6px;
   border-radius: 4px;
 }
