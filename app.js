@@ -13343,6 +13343,776 @@ const PRODUCTS = [
     "verified": true,
     "dealStatus": "active",
     "verifiedSizes": "Tallas mujer hoy: 36 CO, 37 CO, 38 CO"
+  },
+  {
+    "id": "ver-bag-amz-b0frm26f92",
+    "brand": "Adidas",
+    "name": "Adidas PHNM 28L Portátil",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 40.38,
+    "regularPrice": 70.66,
+    "url": "https://www.amazon.com/dp/B0FRM26F92",
+    "image": "imagenes/ver-bag-amz-b0frm26f92.jpg",
+    "materials": "Poliéster resistente + base reforzada",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "Estética muy similar al Adidas Energy: 28L, funda acolchada para portátil, bolsillos frontales con cierre y malla lateral (-43% OFF).",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 16\" · 28L · Multibolsillos"
+  },
+  {
+    "id": "ver-bag-amz-b0dgz2bmdx",
+    "brand": "Adidas",
+    "name": "Adidas Excel 34L Portátil",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 40.37,
+    "regularPrice": 40.37,
+    "url": "https://www.amazon.com/dp/B0DGZ2BMDX",
+    "image": "imagenes/ver-bag-amz-b0dgz2bmdx.jpg",
+    "materials": "Poliéster + base resistente al agua + LoadSpring",
+    "waterproof": true,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "4 compartimentos reales con cremallera, funda portátil, correas acolchadas LoadSpring y base resistente al agua (★4.8).",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 16\" · 34L · 4 cierres"
+  },
+  {
+    "id": "ver-bag-amz-b08jxbwk77",
+    "brand": "Adidas",
+    "name": "Adidas Excel 6 (40L) Portátil",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 45.68,
+    "regularPrice": 60.56,
+    "url": "https://www.amazon.com/dp/B08JXBWK77",
+    "image": "imagenes/ver-bag-amz-b08jxbwk77.jpg",
+    "materials": "Poliéster grueso + base wipe-clean resistente al agua",
+    "waterproof": true,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "Hermano mayor ultra-espacioso (40L): 4 bolsillos exteriores con cierre + 2 laterales para termo (-25% OFF, ★4.8).",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 16\" · 40L · 4 cierres"
+  },
+  {
+    "id": "ver-bag-amz-b0dgyys71x",
+    "brand": "Adidas",
+    "name": "Adidas Prime 37L Portátil",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 47.24,
+    "regularPrice": 70.66,
+    "url": "https://www.amazon.com/dp/B0DGYYS71X",
+    "image": "imagenes/ver-bag-amz-b0dgyys71x.jpg",
+    "materials": "Poliéster reciclado + base fácil de limpiar",
+    "waterproof": true,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "5 bolsillos exteriores con cremallera, funda para portátil y gran capacidad para universidad, oficina o viaje (-33% OFF).",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 16\" · 37L · 5 bolsillos"
+  },
+  {
+    "id": "ver-bag-amz-b073g2gxcz",
+    "brand": "PUMA",
+    "name": "PUMA Contender Portátil",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 33.51,
+    "regularPrice": 40.38,
+    "url": "https://www.amazon.com/dp/B073G2GXCZ",
+    "image": "imagenes/ver-bag-amz-b073g2gxcz.jpg",
+    "materials": "Poliéster + organizador interno + mallas laterales",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "Dos compartimentos principales amplios, funda acolchada para portátil y bolsillos laterales de malla (-17% OFF, 17k reseñas).",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15.6\" · Doble compartimento"
+  },
+  {
+    "id": "ver-bag-amz-b0fxnb3n87",
+    "brand": "Under Armour",
+    "name": "Under Armour Hustle Sport 6.0 Azul",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 19.66,
+    "regularPrice": 50.47,
+    "url": "https://www.amazon.com/dp/B0FXNB3N87",
+    "image": "imagenes/ver-bag-amz-b0fxnb3n87.jpg",
+    "materials": "Tecnología UA Storm repelente al agua + cordón frontal",
+    "waterproof": true,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "Ganga del -61% OFF: tecnología UA Storm repelente al agua, funda portátil 15\", cordón frontal elástico y bolsillos laterales.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15\" · 26L · UA Storm"
+  },
+  {
+    "id": "ver-bag-amz-b0dh5zjytm",
+    "brand": "Under Armour",
+    "name": "Under Armour Hustle Sport 6.0 Negro",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 30.28,
+    "regularPrice": 50.47,
+    "url": "https://www.amazon.com/dp/B0DH5ZJYTM",
+    "image": "imagenes/ver-bag-amz-b0dh5zjytm.jpg",
+    "materials": "Tecnología UA Storm repelente al agua + base recubierta",
+    "waterproof": true,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "Versión en negro del Hustle Sport 6.0 (-40% OFF): tela UA Storm repelente al agua, funda portátil y bolsillos para botella.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15\" · 26L · UA Storm"
+  },
+  {
+    "id": "ver-bag-amz-b0chgvv5l7",
+    "brand": "Under Armour",
+    "name": "Under Armour Hustle 6.0 Negro (29L)",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 36.34,
+    "regularPrice": 60.56,
+    "url": "https://www.amazon.com/dp/B0CHGVV5L7",
+    "image": "imagenes/ver-bag-amz-b0chgvv5l7.jpg",
+    "materials": "UA Storm resistente al agua + compartimento inferior",
+    "waterproof": true,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "Top favorito (-40% OFF, ★4.8): 29L, UA Storm repelente al agua, porta portátil 16\", 2 bolsillos frontales, 2 laterales y bolsillo inferior separado.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 16\" · 29L · UA Storm"
+  },
+  {
+    "id": "ver-bag-amz-b07yxm1klr",
+    "brand": "Under Armour",
+    "name": "Under Armour Hustle 5.0",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 49.46,
+    "regularPrice": 49.46,
+    "url": "https://www.amazon.com/dp/B07YXM1KLR",
+    "image": "imagenes/ver-bag-amz-b07yxm1klr.jpg",
+    "materials": "UA Storm resistente al agua + base resistente a abrasión",
+    "waterproof": true,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "Clásico best-seller con más de 20.000 reseñas (★4.8): excelente organización, tela UA Storm y bolsillo inferior separado.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15\" · 29L · UA Storm"
+  },
+  {
+    "id": "ver-bag-amz-b0f5145tw8",
+    "brand": "Under Armour",
+    "name": "Under Armour Triumph Campus Titanium",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 65.25,
+    "regularPrice": 65.25,
+    "url": "https://www.amazon.com/dp/B0F5145TW8",
+    "image": "imagenes/ver-bag-amz-b0f5145tw8.jpg",
+    "materials": "Tela CORDURA ultra-resistente + UA Storm repelente",
+    "waterproof": true,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "Construcción premium en lona CORDURA súper durable, repelente al agua y múltiples bolsillos funcionales.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15\" · CORDURA · UA Storm"
+  },
+  {
+    "id": "ver-bag-amz-b074kv9tt4",
+    "brand": "MATEIN",
+    "name": "MATEIN Business 15.6\" Antirrobo",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 24.22,
+    "regularPrice": 43.39,
+    "url": "https://www.amazon.com/dp/B074KV9TT4",
+    "image": "imagenes/ver-bag-amz-b074kv9tt4.jpg",
+    "materials": "Poliéster repelente al agua + bolsillo oculto trasero",
+    "waterproof": true,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "El rey en bolsillos funcionales (-44% OFF, 115k reseñas ★4.7): organizador frontal completo, bolsillo oculto trasero, cinta para maleta y tela repelente.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15.6\" · Antirrobo · USB"
+  },
+  {
+    "id": "ver-bag-amz-b087m1h5nb",
+    "brand": "MATEIN",
+    "name": "MATEIN Expandible 15.6\" Multibolsillos",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 25.22,
+    "regularPrice": 46.42,
+    "url": "https://www.amazon.com/dp/B087M1H5NB",
+    "image": "imagenes/ver-bag-amz-b087m1h5nb.jpg",
+    "materials": "Tela repelente al agua + fuelle expansor",
+    "waterproof": true,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "Cremallera expansora para días cargados + 4 compartimentos independientes y bolsillos organizadores (-46% OFF).",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15.6\" · Expandible · 4 cierres"
+  },
+  {
+    "id": "ver-bag-amz-b07qn9npkn",
+    "brand": "MATEIN",
+    "name": "MATEIN Travel 17\" TSA (Cabina)",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 26.23,
+    "regularPrice": 50.46,
+    "url": "https://www.amazon.com/dp/B07QN9NPKN",
+    "image": "imagenes/ver-bag-amz-b07qn9npkn.jpg",
+    "materials": "Poliéster resistente al agua + organizadores de malla",
+    "waterproof": true,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "Abre 180° tipo maleta de cabina, portátil hasta 17\", correas de compresión y múltiples bolsillos internos (-48% OFF).",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 17\" · Apertura 180° · TSA"
+  },
+  {
+    "id": "ver-bag-amz-b0cr9jfd7s",
+    "brand": "Taygeer",
+    "name": "Taygeer Travel Cabina Portátil",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 24.2,
+    "regularPrice": 40.37,
+    "url": "https://www.amazon.com/dp/B0CR9JFD7S",
+    "image": "imagenes/ver-bag-amz-b0cr9jfd7s.jpg",
+    "materials": "Poliéster resistente al agua + bolsa impermeable interna",
+    "waterproof": true,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "Incluye bolsillo impermeable separado para cosas húmedas, compartimento portátil independiente y organizador frontal (-40% OFF, 28k reseñas).",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15.6\" · Bolsillo húmedo"
+  },
+  {
+    "id": "ver-bag-amz-b0cg9y1828",
+    "brand": "Boavan",
+    "name": "Boavan Impermeable 15.6\" + USB",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 24.22,
+    "regularPrice": 24.22,
+    "url": "https://www.amazon.com/dp/B0CG9Y1828",
+    "image": "imagenes/ver-bag-amz-b0cg9y1828.jpg",
+    "materials": "Poliéster impermeable + cremalleras reforzadas",
+    "waterproof": true,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "Morral impermeable para portátil de 15.6\" con varios bolsillos con cierre y puerto USB (★4.6).",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15.6\" · Impermeable · USB"
+  },
+  {
+    "id": "ver-bag-amz-b0ddtl2vdv",
+    "brand": "BAGSMART",
+    "name": "BAGSMART Travel 15.6\" Multibolsillos",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 28.25,
+    "regularPrice": 35.32,
+    "url": "https://www.amazon.com/dp/B0DDTL2VDV",
+    "image": "imagenes/ver-bag-amz-b0ddtl2vdv.jpg",
+    "materials": "Nylon repelente al agua + acolchado ergonómico",
+    "waterproof": true,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "Excelente organización interna con compartimento tech separado y bolsillos de acceso rápido (-20% OFF).",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15.6\" · Compartimento Tech"
+  },
+  {
+    "id": "ver-bag-amz-b0c5sndg7w",
+    "brand": "Lohol",
+    "name": "Lohol Water Resistant Multi-Pocket",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 36.33,
+    "regularPrice": 36.33,
+    "url": "https://www.amazon.com/dp/B0C5SNDG7W",
+    "image": "imagenes/ver-bag-amz-b0c5sndg7w.jpg",
+    "materials": "Nylon resistente al agua + bolsillos frontales/laterales",
+    "waterproof": true,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "Diseño sobrio resistente al agua con múltiples bolsillos reales y excelente comodidad en hombros (★4.7).",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15.6\" · Repelente · Multi-bolsillos"
+  },
+  {
+    "id": "ver-bag-amz-b088kr4zzs",
+    "brand": "JanSport",
+    "name": "JanSport Main Campus 32L",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 44.87,
+    "regularPrice": 62.58,
+    "url": "https://www.amazon.com/dp/B088KR4ZZS",
+    "image": "imagenes/ver-bag-amz-b088kr4zzs.jpg",
+    "materials": "Poliéster reciclado 600D + correas de compresión",
+    "waterproof": false,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "32L reales: 2 compartimentos principales enormes, bolsillo portátil independiente, 2 frontales y correas de compresión laterales (-28% OFF).",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15\" · 32L · 2 compartimentos"
+  },
+  {
+    "id": "ver-bag-amz-b0c1gj9xsd",
+    "brand": "BANGE",
+    "name": "BANGE Business Smart Impermeable 15.6\"",
+    "category": "BAG",
+    "store": "Amazon Prime Colombia",
+    "storeName": "Amazon Prime Colombia",
+    "currency": "USD",
+    "salePrice": 56.52,
+    "regularPrice": 56.52,
+    "url": "https://www.amazon.com/dp/B0C1GJ9XSD",
+    "image": "imagenes/ver-bag-amz-b0c1gj9xsd.jpg",
+    "materials": "Tela recubierta anti-lluvia + cierres sellados",
+    "waterproof": true,
+    "freeShipping": true,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "El más impermeable de la lista: recubrimiento anti-lluvia de alta densidad, cremalleras selladas y organización ejecutiva premium.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15.6\" · Impermeable real"
+  },
+  {
+    "id": "ver-bag-totto-comfort16",
+    "brand": "Totto",
+    "name": "Totto Comfort Porta PC 16\" Negro",
+    "category": "BAG",
+    "store": "Totto CO",
+    "storeName": "Totto CO",
+    "currency": "COP",
+    "salePrice": 131994,
+    "regularPrice": 219990,
+    "url": "https://co.totto.com/morral-universitario-porta-pc-15-comfort-negro-mujer-ma04ind934-24100-n01/p",
+    "image": "imagenes/ver-bag-totto-comfort16.jpg",
+    "materials": "Lona poliéster resistente + espaldar ergonómico",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "Descuentazo -40% OFF directo en Totto Colombia: porta portátil hasta 16\", múltiples bolsillos organizadores y garantía oficial.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 16\" · Ergonómico · Garantía Totto"
+  },
+  {
+    "id": "ver-bag-totto-dakar15",
+    "brand": "Totto",
+    "name": "Totto Dakar Ejecutivo Porta PC 15\" Negro",
+    "category": "BAG",
+    "store": "Totto CO",
+    "storeName": "Totto CO",
+    "currency": "COP",
+    "salePrice": 135992,
+    "regularPrice": 169990,
+    "url": "https://co.totto.com/morral-ejecutivo-dakar-porta-pc-15-negro-hombre-ma04dka001-26200-n01/p",
+    "image": "imagenes/ver-bag-totto-dakar15.jpg",
+    "materials": "Poliéster de alta densidad + organizador interno",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "Morral ejecutivo Totto Dakar (-20% OFF): múltiples compartimentos frontales con cremallera, bolsillo de acceso rápido y porta PC 15\".",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15\" · Ejecutivo · Multibolsillos"
+  },
+  {
+    "id": "ver-bag-totto-dakar17",
+    "brand": "Totto",
+    "name": "Totto Dakar Ejecutivo Porta PC 17\" Negro",
+    "category": "BAG",
+    "store": "Totto CO",
+    "storeName": "Totto CO",
+    "currency": "COP",
+    "salePrice": 199992,
+    "regularPrice": 249990,
+    "url": "https://co.totto.com/morral-ejecutivo-dakar-porta-pc-17-negro-hombre-ma04dka002-26200-n01/p",
+    "image": "imagenes/ver-bag-totto-dakar17.jpg",
+    "materials": "Poliéster de alta densidad + espalda acolchada",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "Versión grande del Totto Dakar (-20% OFF) para portátiles hasta 17\" con excelente distribución de bolsillos y garantía Totto.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 17\" · Gran capacidad · Ejecutivo"
+  },
+  {
+    "id": "ver-bag-totto-datar13",
+    "brand": "Totto",
+    "name": "Totto Datar 2.0 Ejecutivo Porta PC 13\" Azul",
+    "category": "BAG",
+    "store": "Totto CO",
+    "storeName": "Totto CO",
+    "currency": "COP",
+    "salePrice": 101994,
+    "regularPrice": 169990,
+    "url": "https://co.totto.com/morral-datar-20-m-ma04dat003-26160-zn8/p",
+    "image": "imagenes/ver-bag-totto-datar13.jpg",
+    "materials": "Lona poliéster + compartimentos organizadores",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "Ganga al -40% OFF en Totto Colombia: morral ejecutivo compacto y organizado para portátiles de 13\"–14\".",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 13\" · Compacto · -40% OFF"
+  },
+  {
+    "id": "ver-bag-fal-totto-osaka",
+    "brand": "Totto",
+    "name": "Totto Osaka Porta PC 15.4\" Negro",
+    "category": "BAG",
+    "store": "Falabella Colombia",
+    "storeName": "Falabella Colombia",
+    "currency": "COP",
+    "salePrice": 103992,
+    "regularPrice": 129990,
+    "url": "https://www.falabella.com.co/falabella-co/product/148778381/morral-totto-osaka-con-porta-pc-15-4-negro-totto",
+    "image": "imagenes/ver-bag-fal-totto-osaka.jpg",
+    "materials": "Poliéster resistente + bolsillos frontales",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "Totto Osaka negro (-20% OFF en Falabella): práctico, sobrio, con porta PC 15.4\" y bolsillos frontales funcionales.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15.4\" · Clásico urbano"
+  },
+  {
+    "id": "ver-bag-daf-ua-hustlelite",
+    "brand": "Under Armour",
+    "name": "Under Armour Hustle Lite Azul",
+    "category": "BAG",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 94950,
+    "regularPrice": 189900,
+    "url": "https://www.dafiti.com.co/Mochila-Hombre-UNDER-ARMOUR-HUSTLE-LITE-BACKPACK-Azul-Under-Armour-2812312.html",
+    "image": "imagenes/ver-bag-daf-ua-hustlelite.jpg",
+    "materials": "UA Storm repelente al agua + panel trasero acolchado",
+    "waterproof": true,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "Ganga a mitad de precio (-50% OFF) en Dafiti Colombia: tecnología UA Storm repelente al agua y funda acolchada para portátil de 15\".",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15\" · 24L · UA Storm"
+  },
+  {
+    "id": "ver-bag-daf-ua-triumph",
+    "brand": "Under Armour",
+    "name": "Under Armour Triumph Campus Gris",
+    "category": "BAG",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 124950,
+    "regularPrice": 249900,
+    "url": "https://www.dafiti.com.co/Mochila-Hombre-UNDER-ARMOUR-UATRIUMPHCAMPUSBP-GR-Gris-Under-Armour-2816738.html",
+    "image": "imagenes/ver-bag-daf-ua-triumph.jpg",
+    "materials": "UA Storm repelente al agua + cinchas laterales",
+    "waterproof": true,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 9,
+    "desc": "Mitad de precio (-50% OFF) en Dafiti Colombia: morral súper estructurado con tela repelente al agua, múltiples bolsillos y correas de compresión.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15\" · UA Storm · Compresión"
+  },
+  {
+    "id": "ver-bag-daf-columbia-buxton",
+    "brand": "Columbia",
+    "name": "Columbia Buxton 26L Negro",
+    "category": "BAG",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 239940,
+    "regularPrice": 399900,
+    "url": "https://www.dafiti.com.co/Morral-Hombre-Columbia-BUXTON-26L-BACKPACK-Negro-Columbia-2760059.html",
+    "image": "imagenes/ver-bag-daf-columbia-buxton.jpg",
+    "materials": "Poliéster outdoor de alta resistencia + doble compartimento",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 9,
+    "easyCleanScore": 8,
+    "desc": "Descuentazo -40% OFF en Dafiti Colombia: calidad outdoor Columbia de 26L, 2 compartimentos amplios, funda portátil y organizador frontal.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15\" · 26L · Calidad Outdoor"
+  },
+  {
+    "id": "ver-bag-daf-nike-academy",
+    "brand": "Nike",
+    "name": "Nike Academy Team Negro",
+    "category": "BAG",
+    "store": "Dafiti Colombia",
+    "storeName": "Dafiti Colombia",
+    "currency": "COP",
+    "salePrice": 161970,
+    "regularPrice": 269950,
+    "url": "https://www.dafiti.com.co/Morral-Nike-Academy-Team-Negro-2914281.html",
+    "image": "imagenes/ver-bag-daf-nike-academy.jpg",
+    "materials": "Poliéster resistente + base reforzada",
+    "waterproof": true,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 9,
+    "desc": "Descuento -40% OFF en Dafiti Colombia: 30L con compartimento inferior separado, bolsillo frontal y bolsillos laterales para botella.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "30L · Compartimento seco/húmedo"
+  },
+  {
+    "id": "ver-bag-br-nike-academy-az",
+    "brand": "Nike",
+    "name": "Nike Academy Team Azul",
+    "category": "BAG",
+    "store": "Branchos CO",
+    "storeName": "Branchos CO",
+    "currency": "COP",
+    "salePrice": 104000,
+    "regularPrice": 229000,
+    "url": "https://www.tiendasbranchos.com/nike-morral-nk-acdmy-team-hombre-azul-68745/p",
+    "image": "imagenes/ver-bag-br-nike-academy-az.jpg",
+    "materials": "Poliéster resistente + base reforzada",
+    "waterproof": true,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 9,
+    "desc": "Ganga del -55% OFF en Branchos Colombia: morral Nike Academy Team de 30L con varios compartimentos funcionales.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "30L · Compartimento separado · -55%"
+  },
+  {
+    "id": "ver-bag-fal-adidas-apwr",
+    "brand": "Adidas",
+    "name": "Adidas APWR Casual Gris (KQ6788)",
+    "category": "BAG",
+    "store": "Falabella Colombia",
+    "storeName": "Falabella Colombia",
+    "currency": "COP",
+    "salePrice": 212900,
+    "regularPrice": 321930,
+    "url": "https://www.falabella.com.co/falabella-co/product/156235799/morral-adidas-unisex-apwr-casual-kq6788-gris",
+    "image": "imagenes/ver-bag-fal-adidas-apwr.jpg",
+    "materials": "Línea Power Adidas + base recubierta",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Línea Power de Adidas (-34% OFF en Falabella) con correas de compresión laterales y estructura casi igual al Adidas de tu foto.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15.6\" · Correas compresión"
+  },
+  {
+    "id": "ver-bag-fal-adidas-daily",
+    "brand": "Adidas",
+    "name": "Adidas Classic Daily Negro (JD9567)",
+    "category": "BAG",
+    "store": "Falabella Colombia",
+    "storeName": "Falabella Colombia",
+    "currency": "COP",
+    "salePrice": 132900,
+    "regularPrice": 202930,
+    "url": "https://www.falabella.com.co/falabella-co/product/156235801/morral-adidas-unisex-classic-daily-casual-jd9567-negro",
+    "image": "imagenes/ver-bag-fal-adidas-daily.jpg",
+    "materials": "Poliéster reciclado + bolsillos laterales",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Morral urbano Adidas Classic Daily en negro (-35% OFF en Falabella) con compartimento para portátil y bolsillo frontal.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15\" · Urbano diario · -35%"
+  },
+  {
+    "id": "ver-bag-fal-adidas-f1",
+    "brand": "Adidas",
+    "name": "Adidas DNA Audi F1 Team 26L",
+    "category": "BAG",
+    "store": "Falabella Colombia",
+    "storeName": "Falabella Colombia",
+    "currency": "COP",
+    "salePrice": 158990,
+    "regularPrice": 199990,
+    "url": "https://www.falabella.com.co/falabella-co/product/73647703/maleta-deportiva-ne0-au-dna-bp",
+    "image": "imagenes/ver-bag-fal-adidas-f1.jpg",
+    "materials": "Poliéster estructurado + múltiples cierres",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Edición especial Adidas Audi F1 Team (-21% OFF en Falabella): 26L bien distribuido y súper sobrio.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15\" · 26L · Edición F1"
+  },
+  {
+    "id": "ver-bag-fal-targus-motor",
+    "brand": "Targus",
+    "name": "Targus Motor 16\" Negro",
+    "category": "BAG",
+    "store": "Falabella Colombia",
+    "storeName": "Falabella Colombia",
+    "currency": "COP",
+    "salePrice": 129900,
+    "regularPrice": 129900,
+    "url": "https://www.falabella.com.co/falabella-co/product/140313173/Maleta-para-laptop-16%E2%80%B3-Motor-Targus",
+    "image": "imagenes/ver-bag-fal-targus-motor.jpg",
+    "materials": "Poliéster duradero + 2 compartimentos amplios",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Especialista en protección real de portátiles hasta 16\" con múltiples bolsillos internos para cargador, mouse y accesorios.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 16\" · Protección dedicada"
+  },
+  {
+    "id": "ver-bag-fal-targus-intellect",
+    "brand": "Targus",
+    "name": "Targus Intellect Advanced 15.6\" Negro",
+    "category": "BAG",
+    "store": "Falabella Colombia",
+    "storeName": "Falabella Colombia",
+    "currency": "COP",
+    "salePrice": 70900,
+    "regularPrice": 81600,
+    "url": "https://www.falabella.com.co/falabella-co/product/127772399/Morral-Targus-Intellect-Advanced-TSB968GL-70-15.6-Negro",
+    "image": "imagenes/ver-bag-fal-targus-intellect.jpg",
+    "materials": "Poliéster ligero + bolsillo frontal rápido",
+    "waterproof": false,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 8,
+    "desc": "Opción económica de marca confiable ($70.900 en Falabella) con compartimento acolchado para portátil de 15.6\".",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15.6\" · Económico · -13%"
+  },
+  {
+    "id": "ver-bag-fal-onepixel-6",
+    "brand": "One Pixel",
+    "name": "One Pixel 6 Bolsillos Impermeable USB",
+    "category": "BAG",
+    "store": "Falabella Colombia",
+    "storeName": "Falabella Colombia",
+    "currency": "COP",
+    "salePrice": 149900,
+    "regularPrice": 199900,
+    "url": "https://www.falabella.com.co/falabella-co/product/145346614/bolso-morral-portatil-impermeable-unisex-usb-6-bolsillos",
+    "image": "imagenes/ver-bag-fal-onepixel-6.jpg",
+    "materials": "Tela impermeable + 6 bolsillos funcionales + USB",
+    "waterproof": true,
+    "freeShipping": false,
+    "comfortScore": 8,
+    "easyCleanScore": 9,
+    "desc": "Descuento -25% OFF en Falabella: morral impermeable con 6 bolsillos reales independientes y compartimento para portátil.",
+    "verified": true,
+    "dealStatus": "active",
+    "verifiedSizes": "Portátil 15.6\" · 6 Bolsillos · Impermeable"
   }
 ];
 
@@ -13356,7 +14126,7 @@ const STORAGE_KEYS = {
 };
 
 let state = {
-  category: 'ALL', // 'ALL' (Hombre) | 'A' | 'B' | 'C' | 'R' (Rehab) | 'W' (Mujer Chunky) | 'BB' (Blancos Bajitos <$150k) | 'EXPIRED'
+  category: 'ALL', // 'ALL' (Hombre) | 'A' | 'B' | 'C' | 'R' (Rehab) | 'W' (Mujer Chunky) | 'BB' (Blancos Bajitos) | 'BAG' (Bolsos Portátil) | 'EXPIRED'
   vibe: 'all',
   quickBrand: 'ALL',
   search: '',
@@ -13368,7 +14138,8 @@ let state = {
     'HOKA', 'Columbia', 'Altra', 'Brooks', 'Mizuno', 'PUMA', 'Saucony', 'Salomon',
     'FILA', 'Calvin Klein', 'Xero Shoes', 'WHITIN', 'Keds', 'Sybilla', 'Mossimo',
     'Tommy Hilfiger', 'Polo Ralph Lauren', "Levi's", 'Guess', 'Converse',
-    'Amazon Essentials', 'TREME'
+    'Amazon Essentials', 'TREME', 'Totto', 'MATEIN', 'JanSport', 'Targus',
+    'BANGE', 'Taygeer', 'BAGSMART', 'Boavan', 'Lohol', 'One Pixel'
   ]),
   onlyWaterproof: false,
   onlyFreeShipping: false,
@@ -13401,6 +14172,10 @@ function isWomenDeal(p) {
 
 function isBlancosBajitosDeal(p) {
   return p.category === 'BB';
+}
+
+function isBagDeal(p) {
+  return p.category === 'BAG';
 }
 
 function isRehabOnlyDeal(p) {
@@ -13445,6 +14220,7 @@ function getCategoryMeta(cat) {
     case 'C': return { label: 'Máximo Confort' };
     case 'W': return { label: 'Mujer · Chunky' };
     case 'BB': return { label: 'Blancos Bajitos' };
+    case 'BAG': return { label: 'Morral · Portátil' };
     case 'R': return { label: 'Tobillo · Rehab' };
     default: return { label: 'Calzado' };
   }
@@ -13574,6 +14350,7 @@ function getProductSearchIndex(p) {
     p.category === 'C' ? 'maximo confort nube podologo' : '',
     p.category === 'W' ? 'mujer chunky plataforma balenciaga triple s beige blanco marfil' : '',
     p.category === 'BB' ? 'blancos bajitos mujer barato economico 150k suela baja casual' : '',
+    p.category === 'BAG' ? 'bolso morral mochila backpack portatil laptop impermeable multibolsillos' : '',
     p.ankleRehab || p.category === 'R' ? 'tobillo esguince rehab estabilidad propiocepcion barefoot zero drop puntera ancha' : ''
   ].join(' ');
   const normalized = normalizeSearchText(rawFields);
@@ -13659,14 +14436,16 @@ function renderBrandQuickDock() {
       if (!isWomenDeal(p) || isExpiredDeal(p)) return false;
     } else if (state.category === 'BB') {
       if (!isBlancosBajitosDeal(p) || isExpiredDeal(p)) return false;
+    } else if (state.category === 'BAG') {
+      if (!isBagDeal(p) || isExpiredDeal(p)) return false;
     } else if (state.category === 'R') {
       if (!isRehabEligible(p) || isExpiredDeal(p)) return false;
     } else {
-      if (isExpiredDeal(p) || isWomenDeal(p) || isBlancosBajitosDeal(p) || isRehabOnlyDeal(p)) return false;
+      if (isExpiredDeal(p) || isWomenDeal(p) || isBlancosBajitosDeal(p) || isBagDeal(p) || isRehabOnlyDeal(p)) return false;
       if (state.onlyVerified && !p.verified) return false;
       if (state.category !== 'ALL' && p.category !== state.category) return false;
     }
-    if (state.category !== 'W' && state.category !== 'BB' && state.category !== 'R' && !matchesVibe(p, state.vibe)) return false;
+    if (state.category !== 'W' && state.category !== 'BB' && state.category !== 'BAG' && state.category !== 'R' && !matchesVibe(p, state.vibe)) return false;
     return true;
   });
 
@@ -13723,16 +14502,18 @@ function filterProducts(ignoreCatAndBrand = false) {
         if (!isWomenDeal(p) || isExpiredDeal(p)) return false;
       } else if (state.category === 'BB') {
         if (!isBlancosBajitosDeal(p) || isExpiredDeal(p)) return false;
+      } else if (state.category === 'BAG') {
+        if (!isBagDeal(p) || isExpiredDeal(p)) return false;
       } else if (state.category === 'R') {
         if (!isRehabEligible(p) || isExpiredDeal(p)) return false;
       } else {
-        if (isExpiredDeal(p) || isWomenDeal(p) || isBlancosBajitosDeal(p) || isRehabOnlyDeal(p)) return false;
+        if (isExpiredDeal(p) || isWomenDeal(p) || isBlancosBajitosDeal(p) || isBagDeal(p) || isRehabOnlyDeal(p)) return false;
         if (state.onlyVerified && !p.verified) return false;
         if (!ignoreCatAndBrand && state.category !== 'ALL' && p.category !== state.category) return false;
       }
     }
 
-    if (!ignoreCatAndBrand && state.category !== 'W' && state.category !== 'BB' && state.category !== 'R' && !matchesVibe(p, state.vibe)) return false;
+    if (!ignoreCatAndBrand && state.category !== 'W' && state.category !== 'BB' && state.category !== 'BAG' && state.category !== 'R' && !matchesVibe(p, state.vibe)) return false;
     if (!ignoreCatAndBrand && state.quickBrand !== 'ALL' && p.brand !== state.quickBrand) return false;
 
     if (state.search.trim() !== '') {
@@ -13763,9 +14544,10 @@ function filterProducts(ignoreCatAndBrand = false) {
 }
 
 function updateCountsAndStats() {
-  const activeMen = PRODUCTS.filter(p => !state.discarded.has(p.id) && !isExpiredDeal(p) && !isWomenDeal(p) && !isBlancosBajitosDeal(p) && !isRehabOnlyDeal(p) && (!state.onlyVerified || p.verified));
+  const activeMen = PRODUCTS.filter(p => !state.discarded.has(p.id) && !isExpiredDeal(p) && !isWomenDeal(p) && !isBlancosBajitosDeal(p) && !isBagDeal(p) && !isRehabOnlyDeal(p) && (!state.onlyVerified || p.verified));
   const activeWomen = PRODUCTS.filter(p => !state.discarded.has(p.id) && !isExpiredDeal(p) && isWomenDeal(p));
   const activeBB = PRODUCTS.filter(p => !state.discarded.has(p.id) && !isExpiredDeal(p) && isBlancosBajitosDeal(p));
+  const activeBags = PRODUCTS.filter(p => !state.discarded.has(p.id) && !isExpiredDeal(p) && isBagDeal(p));
   const activeRehab = PRODUCTS.filter(p => !state.discarded.has(p.id) && !isExpiredDeal(p) && isRehabEligible(p));
   const expiredCatalog = PRODUCTS.filter(p => !state.discarded.has(p.id) && isExpiredDeal(p));
 
@@ -13776,6 +14558,7 @@ function updateCountsAndStats() {
   const countR = document.getElementById('countR');
   const countW = document.getElementById('countW');
   const countBB = document.getElementById('countBB');
+  const countBAG = document.getElementById('countBAG');
   const countExpired = document.getElementById('countExpired');
 
   if (countAll) countAll.textContent = activeMen.length;
@@ -13785,6 +14568,7 @@ function updateCountsAndStats() {
   if (countR) countR.textContent = activeRehab.length;
   if (countW) countW.textContent = activeWomen.length;
   if (countBB) countBB.textContent = activeBB.length;
+  if (countBAG) countBAG.textContent = activeBags.length;
   if (countExpired) countExpired.textContent = expiredCatalog.length;
 
   const sizeMeta = document.getElementById('brandSizeMeta');
@@ -13793,9 +14577,11 @@ function updateCountsAndStats() {
       ? 'MUJER · TALLAS 35–38 CO (5–7.5 US)'
       : (state.category === 'BB'
         ? 'MUJER · BLANCOS BAJITOS (DESDE $59K · HASTA -71%)'
-        : (state.category === 'R'
-          ? 'REHAB TOBILLO · ZERO-DROP & ESTABILIDAD'
-          : 'CO · TALLAS 41–44 (10–11 US)'));
+        : (state.category === 'BAG'
+          ? 'BOLSOS PORTÁTIL · MULTIBOLSILLOS (<$250K COP)'
+          : (state.category === 'R'
+            ? 'REHAB TOBILLO · ZERO-DROP & ESTABILIDAD'
+            : 'CO · TALLAS 41–44 (10–11 US)')));
   }
 
   const likedBadge = document.getElementById('likedCountBadge');
@@ -13810,7 +14596,7 @@ function updateCountsAndStats() {
   if (state.onlyFreeShipping) filterCount++;
   if (state.onlyBigDiscount) filterCount++;
   if (state.stores.size < 7) filterCount++;
-  if (state.brands.size < 34) filterCount++;
+  if (state.brands.size < 44) filterCount++;
 
   const badge = document.getElementById('activeFiltersBadge');
   if (badge) {
@@ -13833,12 +14619,13 @@ function renderProducts() {
   const expiredBanner = document.getElementById('expiredBanner');
   const womenBanner = document.getElementById('womenBanner');
   const blancosBanner = document.getElementById('blancosBanner');
+  const bagsBanner = document.getElementById('bagsBanner');
   const rehabBanner = document.getElementById('rehabBanner');
   let filtered = filterProducts(false);
   let broadenedFromCat = false;
 
   // Si hay texto en el buscador y en la pestaña/marca actual dio 0 resultados, amplía automáticamente a todo el catálogo activo (hombre) para no dejar al usuario en 0 pares
-  if (filtered.length === 0 && state.search.trim() !== '' && state.viewMode === 'catalog' && state.category !== 'W' && state.category !== 'BB' && state.category !== 'R' && state.category !== 'EXPIRED') {
+  if (filtered.length === 0 && state.search.trim() !== '' && state.viewMode === 'catalog' && state.category !== 'W' && state.category !== 'BB' && state.category !== 'BAG' && state.category !== 'R' && state.category !== 'EXPIRED') {
     const broad = filterProducts(true);
     if (broad.length > 0) {
       filtered = broad;
@@ -13862,6 +14649,9 @@ function renderProducts() {
   if (blancosBanner) {
     blancosBanner.style.display = (state.viewMode === 'catalog' && state.category === 'BB') ? 'block' : 'none';
   }
+  if (bagsBanner) {
+    bagsBanner.style.display = (state.viewMode === 'catalog' && state.category === 'BAG') ? 'block' : 'none';
+  }
   if (rehabBanner) {
     rehabBanner.style.display = (state.viewMode === 'catalog' && state.category === 'R') ? 'block' : 'none';
   }
@@ -13876,6 +14666,8 @@ function renderProducts() {
     countText.textContent = `${filtered.length} pares mujer`;
   } else if (state.category === 'BB') {
     countText.textContent = `${filtered.length} pares blancos bajitos`;
+  } else if (state.category === 'BAG') {
+    countText.textContent = `${filtered.length} bolsos`;
   } else if (state.category === 'R') {
     countText.textContent = `${filtered.length} pares rehab tobillo`;
   } else if (broadenedFromCat) {
@@ -13964,7 +14756,7 @@ function renderProducts() {
             onerror="this.onerror=null; this.src='imagenes/cat-a-1.jpg';"
           />
 
-          ${p.waterproof ? `<span class="stage-waterproof">Waterproof / GTX</span>` : ''}
+          ${p.waterproof ? `<span class="stage-waterproof">${isBagDeal(p) ? 'Repelente / Impermeable' : 'Waterproof / GTX'}</span>` : ''}
         </div>
 
         <div class="card-info">
@@ -13990,9 +14782,9 @@ function renderProducts() {
           </div>
 
           <div class="card-bottom-row">
-            <span class="sizes-line ${(!p.verified || expired) ? 'unverified' : ''}" title="${expired ? (p.statusReason || 'Sin stock hoy') : 'Tallas disponibles hoy'}">
+            <span class="sizes-line ${(!p.verified || expired) ? 'unverified' : ''}" title="${expired ? (p.statusReason || 'Sin stock hoy') : (isBagDeal(p) ? 'Capacidad y compatibilidad' : 'Tallas disponibles hoy')}">
               <span class="sizes-dot"></span>
-              <span>${expired ? (p.dealStatus === 'no_discount' ? 'Precio regular' : 'Sin stock hoy') : `Talla ${rawSizes}`}</span>
+              <span>${expired ? (p.dealStatus === 'no_discount' ? 'Precio regular' : 'Sin stock hoy') : (isBagDeal(p) ? rawSizes : `Talla ${rawSizes}`)}</span>
             </span>
 
             <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="store-link-direct">
@@ -14300,7 +15092,7 @@ function initEvents() {
       chip.classList.add('active');
       state.vibe = chip.dataset.vibe;
       state.viewMode = 'catalog';
-      if (state.category === 'EXPIRED' || state.category === 'W' || state.category === 'BB') {
+      if (state.category === 'EXPIRED' || state.category === 'W' || state.category === 'BB' || state.category === 'BAG') {
         state.category = 'ALL';
         document.querySelectorAll('#categoryTabs .nav-tab').forEach(t => t.classList.toggle('active', t.dataset.cat === 'ALL'));
       }

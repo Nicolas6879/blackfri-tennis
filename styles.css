@@ -202,6 +202,19 @@ body {
   background: #1D2B36;
 }
 
+.nav-tab-bags {
+  color: #2E4239;
+  font-weight: 600;
+}
+
+.nav-tab-bags.active {
+  color: #182921;
+}
+
+.nav-tab-bags.active::after {
+  background: #182921;
+}
+
 .nav-tab-rehab {
   color: #006340;
   font-weight: 600;
@@ -306,6 +319,38 @@ body {
 }
 
 .blancos-banner code {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.bags-banner {
+  margin-bottom: 22px;
+  padding: 15px 20px;
+  border-radius: 10px;
+  background: #EAEFE9;
+  border: 1px solid #CCD8CA;
+}
+
+.bags-banner-kicker {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #254032;
+  margin-bottom: 4px;
+}
+
+.bags-banner p {
+  font-size: 0.84rem;
+  color: var(--ink-dark);
+  line-height: 1.48;
+}
+
+.bags-banner code {
   font-family: var(--font-mono);
   font-size: 0.78rem;
   background: rgba(255, 255, 255, 0.85);
